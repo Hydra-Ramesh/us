@@ -1,0 +1,4085 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+  <meta name="theme-color" content="#7e171d">
+  <meta name="description" content="অঙ্কিতা ও রমেশের শুভ পরিণয়ের ঐতিহ্যবাহী ডিজিটাল নিমন্ত্রণপত্র। ১০ ডিসেম্বর ২০৩১ · হোটেল ডলফিন, দিঘা।">
+  <title>শুভ পরিণয় — অঙ্কিতা ও রমেশ</title>
+
+  <!-- Custom Wedding SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%237c1118' stroke='%23f4dca0' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23c89536' stroke-width='1.2' stroke-dasharray='3 3'/%3E%3Ctext x='32' y='41' font-size='28' text-anchor='middle' fill='%23fff1c9'%3E%E2%9D%80%3C/text%3E%3C/svg%3E">
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="শুভ পরিণয় — অঙ্কিতা ও রমেশ | ১০ ডিসেম্বর ২০৩১">
+  <meta property="og:description" content="অঙ্কিতা রাউত ও রমেশ দাসের শুভ বিবাহে সাদর আমন্ত্রণ। স্থান: হোটেল ডলফিন, দিঘা।">
+  <meta property="og:image" content="assets/images/gallery-2.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="শুভ পরিণয় — অঙ্কিতা ও রমেশ">
+  <meta name="twitter:description" content="১০ ডিসেম্বর ২০৩১ · হোটেল ডলফিন, দিঘা">
+  <meta name="twitter:image" content="assets/images/gallery-2.jpg">
+
+  <!-- Preload Hero Assets -->
+  <link rel="preload" as="image" href="invitation/background.png">
+  <link rel="preload" as="image" href="invitation/lamp.png">
+  <link rel="preload" as="image" href="invitation/mandala%203.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&amp;family=Hind+Siliguri:wght@400;500;600;700&amp;family=Noto+Serif+Bengali:wght@400;500;600;700&amp;family=Tiro+Bangla:ital@0;1&amp;display=swap" rel="stylesheet">
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer=""></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer=""></script>
+
+  <style>
+    :root {
+      --ivory: #fdf8ee;
+      --cream: #f5e9d0;
+      --paper-dark: #e6d1aa;
+      --sindoor: #7c1118;
+      --sindoor-bright: #a61c24;
+      --sindoor-deep: #3d0509;
+      --haldi: #e5a122;
+      --mustard: #c98014;
+      --gold: #c89536;
+      --gold-light: #f4dca0;
+      --gold-shine: #fff1c9;
+      --banana-leaf: #1e4d32;
+      --ink: #271310;
+      --ink-soft: #5c3d35;
+      --font-bn-serif: 'Noto Serif Bengali', 'Tiro Bangla', serif;
+      --font-bn-sans: 'Hind Siliguri', sans-serif;
+      --font-en-serif: 'Cormorant Garamond', Georgia, serif;
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--sindoor-deep);
+      color: var(--ink);
+      font-family: var(--font-bn-sans);
+      overflow-x: hidden;
+    }
+
+    body {
+      min-height: 100vh;
+      overflow-x: hidden;
+      background: var(--ivory);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.locked {
+      overflow: hidden;
+      height: 100vh;
+      height: 100dvh;
+    }
+
+    .paper-grain {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+      opacity: 0.3;
+      background-image: radial-gradient(rgba(126, 23, 29, 0.08) 1px, transparent 0),
+                        radial-gradient(rgba(212, 140, 28, 0.07) 1px, transparent 0);
+      background-size: 26px 26px;
+      background-position: 0 0, 13px 13px;
+    }
+
+    /* ==========================================================================
+       SHARED TRADITIONAL DECORATION HELPERS
+       ========================================================================== */
+    .deco-screen {
+      mix-blend-mode: screen;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .deco-multiply {
+      mix-blend-mode: multiply;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    /* Hanging Brass Lamps ("lamp.png") */
+    .hanging-lamp {
+      position: absolute;
+      top: -6px;
+      width: clamp(68px, 8.5vw, 118px);
+      height: auto;
+      z-index: 6;
+      filter: contrast(1.18) brightness(1.06);
+      transform-origin: top center;
+      animation: lampSway 4.8s ease-in-out infinite alternate;
+    }
+
+    .hanging-lamp.left {
+      left: clamp(0.75rem, 3.5vw, 3rem);
+    }
+
+    .hanging-lamp.right {
+      right: clamp(0.75rem, 3.5vw, 3rem);
+      animation-delay: -2.1s;
+    }
+
+    @keyframes lampSway {
+      0% { transform: rotate(-3deg); }
+      100% { transform: rotate(3deg); }
+    }
+
+    /* Top Corner Marigold Garlands ("ganda ful.png") */
+    .top-garland {
+      position: absolute;
+      top: 0;
+      width: clamp(105px, 14vw, 195px);
+      height: auto;
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .top-garland.left {
+      left: 0;
+    }
+
+    .top-garland.right {
+      right: 0;
+      transform: scaleX(-1);
+    }
+
+    /* Bottom-placed Standing Pot & Garland Decor ("decor element.png") */
+    .bottom-decor-pot {
+      position: absolute;
+      bottom: 8px;
+      width: clamp(110px, 14vw, 195px);
+      height: auto;
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .bottom-decor-pot.left {
+      left: clamp(6px, 2vw, 28px);
+    }
+
+    .bottom-decor-pot.right {
+      right: clamp(6px, 2vw, 28px);
+      transform: scaleX(-1);
+    }
+
+    /* ==========================================================================
+       ENTRY SCREEN — "invitation/bg design.png" ROTATING BEHIND ENVELOPE
+       ========================================================================== */
+    .entry-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 500;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(1rem, 3vw, 2rem);
+      background:
+        radial-gradient(circle at 50% 42%, rgba(244, 220, 160, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 50% 48%, #9e141d 0%, #6d0810 52%, #360307 100%);
+      transition: opacity 0.9s var(--ease-out-expo), transform 1.1s var(--ease-out-expo), visibility 1s;
+      overflow: hidden;
+    }
+
+    .entry-screen::before {
+      content: '';
+      position: absolute;
+      width: min(92vw, 620px);
+      height: min(92vw, 620px);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(244, 220, 160, 0.18) 0%, rgba(229, 161, 34, 0.06) 45%, transparent 72%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .entry-screen.is-entering {
+      opacity: 0;
+      transform: scale(1.18);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .entry-bg-mandala-img {
+      position: absolute;
+      width: min(112vw, 760px);
+      height: min(112vw, 760px);
+      object-fit: contain;
+      filter: contrast(1.45) brightness(1.05);
+      mix-blend-mode: screen;
+      opacity: 0.55;
+      -webkit-mask-image: radial-gradient(circle, #000 44%, transparent 68%);
+      mask-image: radial-gradient(circle, #000 44%, transparent 68%);
+      pointer-events: none;
+      animation: slowMandalaSpin 48s linear infinite;
+    }
+
+    @keyframes slowMandalaSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes slowMandalaSpinReverse {
+      0% { transform: rotate(360deg); }
+      100% { transform: rotate(0deg); }
+    }
+
+    .entry-topline {
+      position: relative;
+      z-index: 3;
+      font-family: var(--font-bn-serif);
+      font-size: clamp(0.92rem, 1.45vw, 1.1rem);
+      letter-spacing: 0.18em;
+      color: var(--gold-shine);
+      margin-bottom: 1.25rem;
+      padding: 0.35rem 1.25rem;
+      border-radius: 999px;
+      border: 1px solid rgba(244, 220, 160, 0.35);
+      background: rgba(61, 5, 9, 0.45);
+      backdrop-filter: blur(6px);
+      font-weight: 600;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+    }
+
+    .entry-card {
+      position: relative;
+      z-index: 3;
+      width: min(92vw, 540px);
+      aspect-ratio: 1.44 / 1;
+      border: 1.5px solid rgba(244, 220, 160, 0.65);
+      border-radius: 8px;
+      padding: 0;
+      cursor: pointer;
+      background: linear-gradient(160deg, #ffffff 0%, #f9f3e7 65%, #ede1cb 100%);
+      box-shadow:
+        0 32px 76px rgba(18, 2, 3, 0.72),
+        0 0 45px rgba(244, 220, 160, 0.16),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.95);
+      transition: transform 0.55s var(--ease-out-expo), box-shadow 0.55s var(--ease-out-expo);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: visible;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .entry-card:hover,
+    .entry-card:focus-visible {
+      transform: translateY(-7px) scale(1.022);
+      box-shadow:
+        0 42px 92px rgba(18, 2, 3, 0.82),
+        0 0 60px rgba(244, 220, 160, 0.28);
+      outline: none;
+    }
+
+    .entry-envelope-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 6px;
+      pointer-events: none;
+    }
+
+    .entry-mandala-seal {
+      position: relative;
+      z-index: 4;
+      width: clamp(134px, 34vw, 205px);
+      height: clamp(134px, 34vw, 205px);
+      display: grid;
+      place-items: center;
+      transform: translateY(4%);
+      transition: transform 0.5s var(--ease-out-expo);
+      filter: drop-shadow(0 8px 18px rgba(92, 13, 17, 0.32));
+    }
+
+    .entry-card:hover .entry-mandala-seal {
+      transform: translateY(4%) scale(1.06);
+    }
+
+    .entry-mandala-seal svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .entry-seal-text {
+      position: relative;
+      z-index: 2;
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.22rem, 3.3vw, 1.85rem);
+      line-height: 1.25;
+      font-weight: 700;
+      color: #ffffff;
+      text-align: center;
+      text-shadow: 0 2px 6px rgba(90, 6, 9, 0.45);
+    }
+
+    .entry-couple-strip {
+      position: relative;
+      z-index: 3;
+      margin-top: 1.25rem;
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+      font-weight: 600;
+      color: #fff6e5;
+      letter-spacing: 0.06em;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .entry-hint {
+      position: relative;
+      z-index: 3;
+      margin-top: 0.55rem;
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      color: var(--gold-light);
+      font-weight: 600;
+      animation: pulseSoft 2.4s ease-in-out infinite;
+    }
+
+    @keyframes pulseSoft {
+      0%, 100% { opacity: 0.65; transform: translateY(0); }
+      50% { opacity: 1; transform: translateY(-2px); }
+    }
+
+    /* ==========================================================================
+       MAIN 10-PAGE VERTICAL STORYTELLING SHELL
+       ========================================================================== */
+    .site-shell {
+      position: relative;
+      opacity: 0;
+      transition: opacity 0.9s ease 0.15s;
+    }
+
+    .site-shell.is-visible {
+      opacity: 1;
+    }
+
+    .reading-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3.5px;
+      z-index: 200;
+      background: rgba(61, 5, 9, 0.18);
+    }
+
+    .reading-progress span {
+      display: block;
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold-light), var(--haldi), var(--sindoor-bright), var(--gold-light));
+      box-shadow: 0 0 10px rgba(244, 220, 160, 0.65);
+      transition: width 0.12s linear;
+    }
+
+    .ambient-particles {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 120;
+      opacity: 0.72;
+    }
+
+    .chapter-dots {
+      position: fixed;
+      right: clamp(0.65rem, 1.8vw, 1.4rem);
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 150;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    .chapter-dots button {
+      position: relative;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold);
+      background: rgba(253, 248, 238, 0.52);
+      box-shadow: 0 2px 6px rgba(61, 5, 9, 0.22);
+      cursor: pointer;
+      padding: 0;
+      transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .chapter-dots button::after {
+      content: attr(data-label);
+      position: absolute;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%) translateX(6px);
+      padding: 0.22rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(61, 5, 9, 0.88);
+      border: 1px solid rgba(244, 220, 160, 0.55);
+      color: var(--gold-shine);
+      font-family: var(--font-bn-serif);
+      font-size: 0.76rem;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+    }
+
+    .chapter-dots button:hover::after,
+    .chapter-dots button:focus-visible::after {
+      opacity: 1;
+      transform: translateY(-50%) translateX(0);
+    }
+
+    .chapter-dots button.active {
+      transform: scale(1.45);
+      background: var(--haldi);
+      border-color: var(--sindoor);
+      box-shadow: 0 0 0 3px rgba(244, 220, 160, 0.35);
+    }
+
+    .chapter {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(4rem, 8vh, 6.5rem) clamp(1.25rem, 5vw, 4rem);
+      overflow: hidden;
+    }
+
+    .chapter:not(:last-of-type)::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 8%;
+      right: 8%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(200, 149, 54, 0.48), transparent);
+      z-index: 8;
+      pointer-events: none;
+    }
+
+    .paper-section {
+      background:
+        radial-gradient(ellipse 90% 60% at 50% 0%, #fffef9 0%, var(--ivory) 55%, var(--cream) 100%);
+      color: var(--ink);
+    }
+
+    .cream-section {
+      background:
+        radial-gradient(ellipse 85% 75% at 50% 45%, #fcf4e4 0%, #f1e0be 65%, #e7cf9f 100%);
+      color: var(--ink);
+    }
+
+    .red-section {
+      background:
+        radial-gradient(circle at 50% 24%, var(--sindoor-bright) 0%, var(--sindoor) 48%, var(--sindoor-deep) 100%);
+      color: #fff8ec;
+    }
+
+    .eyebrow {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(0.95rem, 1.4vw, 1.12rem);
+      letter-spacing: 0.08em;
+      color: var(--sindoor);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .eyebrow.light {
+      color: var(--gold-light);
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto clamp(2.2rem, 5vh, 3.5rem);
+      position: relative;
+      z-index: 3;
+    }
+
+    .section-heading h2 {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(2.1rem, 4.8vw, 3.35rem);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .section-heading h2 em {
+      font-style: italic;
+      color: var(--mustard);
+      font-weight: 600;
+    }
+
+    .red-section .section-heading h2 em {
+      color: var(--gold-light);
+    }
+
+    .ornament-divider {
+      margin-top: 0.85rem;
+      font-size: 1.15rem;
+      letter-spacing: 0.35em;
+      color: var(--mustard);
+    }
+
+    .ornament-divider.light {
+      color: var(--gold-light);
+    }
+
+    /* ==========================================================================
+       PAGE 01 — শুভ পরিণয়
+       ========================================================================== */
+    .welcome {
+      background: #230608;
+      color: #fff9ee;
+      text-align: center;
+    }
+
+    .welcome-backdrop {
+      position: absolute;
+      inset: -40px;
+      z-index: 1;
+      background:
+        radial-gradient(circle at 22% 28%, rgba(244, 174, 42, 0.45) 0%, transparent 45%),
+        radial-gradient(circle at 78% 32%, rgba(214, 58, 47, 0.55) 0%, transparent 50%),
+        linear-gradient(160deg, #5e0d12 0%, #8e1b20 45%, #3d080b 100%);
+    }
+
+    .welcome-backdrop-img {
+      position: absolute;
+      inset: -35px;
+      z-index: 2;
+      width: calc(100% + 70px);
+      height: calc(100% + 70px);
+      object-fit: cover;
+      opacity: 0.82;
+      filter: blur(12px) brightness(0.76) saturate(1.18);
+      transform: scale(1.08);
+      animation: ambientDrift 18s ease-in-out infinite alternate;
+    }
+
+    @keyframes ambientDrift {
+      0% { transform: scale(1.06) translate(0px, 0px); }
+      100% { transform: scale(1.13) translate(-12px, -8px); }
+    }
+
+    .welcome-bokeh {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      background-image:
+        radial-gradient(circle at 18% 65%, rgba(255, 215, 115, 0.32) 0 18px, transparent 36px),
+        radial-gradient(circle at 82% 22%, rgba(255, 200, 90, 0.28) 0 24px, transparent 48px),
+        radial-gradient(circle at 72% 74%, rgba(255, 165, 65, 0.25) 0 15px, transparent 32px);
+      filter: blur(6px);
+      animation: bokehFloat 11s ease-in-out infinite alternate;
+    }
+
+    @keyframes bokehFloat {
+      0% { transform: translateY(0); opacity: 0.75; }
+      100% { transform: translateY(-18px); opacity: 1; }
+    }
+
+    .welcome-vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      background: radial-gradient(circle at 50% 50%, rgba(35, 6, 8, 0.22) 0%, rgba(24, 3, 5, 0.72) 100%);
+      pointer-events: none;
+    }
+
+    .welcome-mandala-wrap {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: min(92vw, 620px);
+      height: min(92vw, 620px);
+      z-index: 6;
+      pointer-events: none;
+      display: grid;
+      place-items: center;
+    }
+
+    .welcome-mandala-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: contrast(1.4) brightness(1.1);
+      mix-blend-mode: screen;
+      opacity: 0.42;
+      -webkit-mask-image: radial-gradient(circle, #000 44%, transparent 68%);
+      mask-image: radial-gradient(circle, #000 44%, transparent 68%);
+      animation: slowMandalaSpin 55s linear infinite;
+    }
+
+    .welcome-copy {
+      position: relative;
+      z-index: 10;
+      max-width: 820px;
+      padding: 1rem;
+    }
+
+    .welcome-title-bn {
+      display: inline-block;
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.15rem, 2.3vw, 1.55rem);
+      color: var(--gold-shine);
+      letter-spacing: 0.18em;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+      padding: 0.4rem 1.4rem;
+      border-radius: 999px;
+      border: 1px solid rgba(244, 220, 160, 0.35);
+      background: rgba(61, 5, 9, 0.42);
+      backdrop-filter: blur(8px);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
+    }
+
+    .welcome-names {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(2.85rem, 8.5vw, 6.2rem);
+      line-height: 1.15;
+      font-weight: 700;
+      color: #ffffff;
+      filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.65));
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.25em;
+    }
+
+    .welcome-names .stagger-name {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(28px);
+      background: linear-gradient(180deg, #ffffff 0%, #fff7e2 58%, #f3d285 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .welcome-names em {
+      font-family: var(--font-en-serif);
+      font-style: italic;
+      font-weight: 500;
+      font-size: 0.68em;
+      color: var(--gold-light);
+      opacity: 0;
+      transform: scale(0.8);
+    }
+
+    .gold-rule {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      margin: 1.4rem auto;
+      max-width: 340px;
+    }
+
+    .gold-rule i {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-light), transparent);
+    }
+
+    .gold-rule span {
+      color: var(--gold-light);
+      font-size: 1.1rem;
+    }
+
+    .welcome-line {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.05rem, 2.1vw, 1.42rem);
+      color: #faeed7;
+      line-height: 1.65;
+      max-width: 560px;
+      margin: 0 auto;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.68);
+    }
+
+    .welcome-bottom {
+      position: absolute;
+      bottom: 1.6rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.3rem;
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      letter-spacing: 0.2em;
+      opacity: 0.85;
+      white-space: nowrap;
+    }
+
+    .welcome-bottom b {
+      font-size: 1.15rem;
+      animation: bounceDown 1.8s infinite;
+    }
+
+    @keyframes bounceDown {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(6px); }
+    }
+
+    /* ==========================================================================
+       PAGES 02 & 03 — "window.png" + VIDEOS + BOTTOM "decor element.png"
+       ========================================================================== */
+    .portrait-layout {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 1040px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: clamp(1.75rem, 5vw, 4.5rem);
+    }
+
+    .portrait-layout.reverse .portrait-art {
+      order: 2;
+    }
+
+    .portrait-art {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .window-stage {
+      position: relative;
+      width: min(82vw, 370px);
+      aspect-ratio: 3 / 4;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 2px solid rgba(200, 149, 54, 0.55);
+      box-shadow:
+        0 26px 60px rgba(61, 5, 9, 0.24),
+        0 0 0 6px rgba(245, 233, 208, 0.65);
+      cursor: pointer;
+      background: #f5efe4;
+      transition: transform 0.45s var(--ease-out-expo), box-shadow 0.45s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .window-stage:hover {
+      transform: translateY(-4px);
+      box-shadow:
+        0 32px 68px rgba(61, 5, 9, 0.3),
+        0 0 0 6px rgba(244, 220, 160, 0.55);
+    }
+
+    .red-section .window-stage {
+      box-shadow:
+        0 28px 65px rgba(0, 0, 0, 0.48),
+        0 0 36px rgba(244, 220, 160, 0.16);
+      border: 2px solid rgba(244, 220, 160, 0.68);
+    }
+
+    .window-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .window-character-slot {
+      position: absolute;
+      left: 14%;
+      right: 14%;
+      top: 17.5%;
+      bottom: 2.2%;
+      z-index: 2;
+      border-radius: 160px 160px 6px 6px;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .character-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: bottom center;
+      z-index: 3;
+      mix-blend-mode: screen;
+      filter: contrast(1.18) brightness(1.06);
+    }
+
+    .portrait-tap-hint {
+      margin-top: 0.75rem;
+      font-size: 0.84rem;
+      color: var(--sindoor);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .red-section .portrait-tap-hint {
+      color: var(--gold-light);
+    }
+
+    .portrait-copy .sub-role {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+      font-weight: 600;
+      color: var(--sindoor);
+      margin-bottom: 0.35rem;
+    }
+
+    .red-section .portrait-copy .sub-role {
+      color: var(--gold-light);
+    }
+
+    .portrait-copy h2 {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.18;
+    }
+
+    .portrait-copy .english-name {
+      font-family: var(--font-en-serif);
+      font-style: italic;
+      font-size: clamp(1.18rem, 2vw, 1.5rem);
+      color: var(--ink-soft);
+      margin-top: 0.2rem;
+    }
+
+    .red-section .portrait-copy .english-name {
+      color: rgba(255, 248, 236, 0.8);
+    }
+
+    .portrait-copy .body-copy {
+      margin-top: 1.2rem;
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.02rem, 1.65vw, 1.22rem);
+      line-height: 1.8;
+      max-width: 440px;
+    }
+
+    /* ==========================================================================
+       PAGE 04 — দুই পরিবার | FULL-CIRCLE 50% ROTATING MANDALAS + "gold elements.png"
+       ========================================================================== */
+    .family-side-mandala {
+      position: absolute;
+      top: 50%;
+      width: clamp(320px, 44vw, 600px);
+      height: clamp(320px, 44vw, 600px);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .family-side-mandala.left {
+      left: 0;
+      transform: translate(-50%, -50%);
+    }
+
+    .family-side-mandala.right {
+      right: 0;
+      transform: translate(50%, -50%);
+    }
+
+    .family-side-mandala img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: invert(1) sepia(1) saturate(3.2) hue-rotate(-32deg) contrast(1.55) brightness(1.02);
+      mix-blend-mode: multiply;
+      opacity: 0.24;
+      -webkit-mask-image: radial-gradient(circle, #000 45%, transparent 69%);
+      mask-image: radial-gradient(circle, #000 45%, transparent 69%);
+    }
+
+    .family-side-mandala.left img {
+      animation: slowMandalaSpin 52s linear infinite;
+    }
+
+    .family-side-mandala.right img {
+      animation: slowMandalaSpinReverse 52s linear infinite;
+    }
+
+    .family-split {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 960px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: start;
+      gap: clamp(1.5rem, 4vw, 3.5rem);
+      margin-top: 0.5rem;
+    }
+
+    .family-side {
+      text-align: center;
+      padding: 0.5rem 1rem;
+    }
+
+    .family-side.left {
+      text-align: right;
+    }
+
+    .family-side.right {
+      text-align: left;
+    }
+
+    .family-side .side-tag {
+      display: inline-block;
+      font-family: var(--font-bn-serif);
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--sindoor);
+      border-bottom: 1.5px solid var(--mustard);
+      padding-bottom: 0.25rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .family-side h3 {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.65rem, 3.2vw, 2.25rem);
+      color: var(--ink);
+      margin-bottom: 1.4rem;
+    }
+
+    .parent-entry {
+      margin-bottom: 1.15rem;
+    }
+
+    .parent-entry span {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--sindoor);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.15rem;
+    }
+
+    .parent-entry strong {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.18rem, 2.1vw, 1.42rem);
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .family-residence {
+      display: inline-block;
+      margin-top: 0.6rem;
+      font-family: var(--font-bn-serif);
+      font-size: 1rem;
+      color: var(--ink-soft);
+    }
+
+    .family-center-divider {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      align-self: stretch;
+      min-height: 250px;
+      color: var(--sindoor);
+    }
+
+    .family-center-divider i {
+      flex: 1;
+      width: 1.5px;
+      background: linear-gradient(180deg, transparent, var(--sindoor), var(--mustard), var(--sindoor), transparent);
+    }
+
+    .family-center-divider span {
+      padding: 0.7rem 0;
+      font-size: 1.35rem;
+      color: var(--mustard);
+    }
+
+    .family-gold-flourish {
+      position: relative;
+      z-index: 2;
+      margin-top: 1.65rem;
+      width: clamp(220px, 34vw, 380px);
+      height: auto;
+      mix-blend-mode: darken;
+      filter: contrast(1.25) saturate(1.2);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    /* ==========================================================================
+       PAGE 05 — শুভ দিন | "lamp.png" + "mandala 3.png" + COUNTDOWN
+       ========================================================================== */
+    .date-layout {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 900px;
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      align-items: center;
+      gap: clamp(2rem, 5vw, 4rem);
+    }
+
+    .calendar-wrap {
+      position: relative;
+      display: grid;
+      place-items: center;
+    }
+
+    .calendar-behind-mandala {
+      position: absolute;
+      width: 135%;
+      height: 135%;
+      object-fit: contain;
+      opacity: 0.35;
+      animation: slowMandalaSpin 60s linear infinite;
+    }
+
+    .calendar-art {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      background: radial-gradient(circle at 50% 25%, #fffef8 0%, #fcf3e0 100%);
+      color: var(--ink);
+      border-radius: 22px;
+      padding: 1.9rem 1.55rem;
+      text-align: center;
+      border: 2.5px solid var(--gold);
+      box-shadow:
+        0 26px 58px rgba(0, 0, 0, 0.36),
+        inset 0 0 0 6px #fffaf0,
+        inset 0 0 0 7.5px rgba(200, 149, 54, 0.42);
+    }
+
+    .calendar-top {
+      font-size: 0.78rem;
+      letter-spacing: 0.22em;
+      color: var(--banana-leaf);
+      font-weight: 700;
+    }
+
+    .calendar-month {
+      font-family: var(--font-en-serif);
+      font-size: 1.48rem;
+      letter-spacing: 0.18em;
+      color: var(--mustard);
+      font-weight: 600;
+      margin-top: 0.35rem;
+    }
+
+    .calendar-day {
+      font-family: var(--font-bn-serif);
+      font-size: 4.65rem;
+      line-height: 1.05;
+      font-weight: 700;
+      background: linear-gradient(160deg, var(--sindoor-bright) 0%, var(--sindoor) 65%, var(--sindoor-deep) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin: 0.3rem 0;
+    }
+
+    .calendar-bengali {
+      font-family: var(--font-bn-serif);
+      font-size: 1.22rem;
+      font-weight: 700;
+      color: var(--sindoor-deep);
+      background: linear-gradient(90deg, rgba(244, 220, 160, 0.45), rgba(229, 161, 34, 0.25), rgba(244, 220, 160, 0.45));
+      border: 1px solid rgba(200, 149, 54, 0.45);
+      display: inline-block;
+      padding: 0.32rem 1.1rem;
+      border-radius: 999px;
+      margin-top: 0.35rem;
+    }
+
+    .calendar-weekday {
+      margin-top: 0.65rem;
+      font-family: var(--font-bn-serif);
+      font-size: 1.1rem;
+      color: var(--ink-soft);
+    }
+
+    .countdown-panel h3 {
+      font-family: var(--font-bn-serif);
+      font-size: 1.75rem;
+      color: var(--gold-shine);
+      margin-bottom: 1.1rem;
+    }
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.85rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .countdown div {
+      background: linear-gradient(180deg, rgba(255, 248, 236, 0.14) 0%, rgba(61, 5, 9, 0.38) 100%);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(244, 220, 160, 0.48);
+      border-top: 2px solid var(--gold-light);
+      border-radius: 14px;
+      padding: 0.95rem 0.45rem;
+      text-align: center;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.22);
+    }
+
+    .countdown b {
+      display: block;
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.45rem, 3vw, 2.25rem);
+      font-variant-numeric: tabular-nums;
+      color: var(--gold-shine);
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+    }
+
+    .countdown small {
+      font-size: 0.85rem;
+      color: #faeed7;
+    }
+
+    .wedding-time {
+      font-family: var(--font-bn-serif);
+      font-size: 1.25rem;
+      color: var(--gold-light);
+      margin-bottom: 1.2rem;
+    }
+
+    .outline-gold,
+    .outline-red {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.7rem 1.45rem;
+      border-radius: 999px;
+      font-family: var(--font-bn-serif);
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+    }
+
+    .outline-gold {
+      background: transparent;
+      border: 1.5px solid var(--gold-light);
+      color: var(--gold-light);
+    }
+
+    .outline-gold:hover {
+      background: var(--gold-light);
+      color: var(--sindoor-deep);
+      transform: translateY(-2px);
+    }
+
+    .outline-red {
+      background: transparent;
+      border: 1.5px solid var(--sindoor);
+      color: var(--sindoor);
+    }
+
+    .outline-red:hover {
+      background: var(--sindoor);
+      color: #fff8ec;
+      transform: translateY(-2px);
+    }
+
+    /* ==========================================================================
+       PAGE 06 — নিমন্ত্রণপত্র | CLEAN ROYAL ENVELOPE + BOTTOM "decor element.png"
+       ========================================================================== */
+    .letter-stage {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      perspective: 1600px;
+    }
+
+    .envelope-closed-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1.5 / 1;
+      max-height: 430px;
+      border-radius: 14px;
+      background: radial-gradient(circle at 50% 42%, #ad1921 0%, #7d0e14 68%, #52070b 100%);
+      border: 2.5px solid var(--gold);
+      box-shadow:
+        0 26px 60px rgba(72, 16, 18, 0.34),
+        inset 0 0 0 6px rgba(237, 211, 155, 0.16);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.45s var(--ease-out-expo), box-shadow 0.45s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .envelope-closed-box:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 34px 72px rgba(72, 16, 18, 0.42);
+    }
+
+    .envelope-closed-box.is-hidden {
+      display: none;
+    }
+
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 58%;
+      background: linear-gradient(180deg, #c9252e 0%, #94141b 65%, #6e0c11 100%);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transform-origin: top center;
+      transition: transform 0.7s var(--ease-out-expo);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .envelope-closed-box.is-opening .envelope-flap {
+      transform: rotateX(180deg);
+    }
+
+    .envelope-decor-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .envelope-front-label {
+      position: relative;
+      z-index: 4;
+      text-align: center;
+      transform: translateY(-22%);
+      pointer-events: none;
+    }
+
+    .envelope-front-label span {
+      display: block;
+      font-family: var(--font-bn-serif);
+      font-size: 0.88rem;
+      letter-spacing: 0.16em;
+      color: var(--gold-light);
+    }
+
+    .envelope-front-label strong {
+      display: block;
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.25rem, 2.5vw, 1.65rem);
+      color: #fffaf0;
+      margin-top: 0.12rem;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+    }
+
+    .wax-seal {
+      position: relative;
+      z-index: 5;
+      width: 94px;
+      height: 94px;
+      border-radius: 50%;
+      border: 3px solid #fff3cf;
+      background: radial-gradient(circle at 35% 32%, #f7c552 0%, #d48b17 65%, #995d08 100%);
+      color: #3d080b;
+      font-family: var(--font-bn-serif);
+      font-size: 1.32rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow:
+        0 0 0 5px rgba(237, 211, 155, 0.3),
+        0 12px 26px rgba(0, 0, 0, 0.5);
+      transition: transform 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      line-height: 1.1;
+    }
+
+    .wax-seal small {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      margin-top: 2px;
+      opacity: 0.92;
+    }
+
+    .envelope-closed-box:hover .wax-seal {
+      transform: scale(1.08);
+    }
+
+    .envelope-bottom-couple {
+      position: absolute;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 4;
+      font-family: var(--font-bn-serif);
+      font-size: 0.95rem;
+      letter-spacing: 0.12em;
+      color: var(--gold-light);
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    .letter-card {
+      display: none;
+      width: 100%;
+      background:
+        radial-gradient(circle at 50% 35%, #fffef9 0%, #fbf2df 72%, #f1dfbd 100%);
+      color: var(--ink);
+      border-radius: 16px;
+      padding: 12px;
+      border: 2.5px solid var(--sindoor);
+      box-shadow:
+        0 26px 65px rgba(78, 16, 18, 0.24),
+        inset 0 0 0 4px #fffaf0,
+        inset 0 0 0 5.5px var(--gold);
+      text-align: center;
+      animation: letterUnfoldIn 0.75s var(--ease-out-expo) forwards;
+    }
+
+    .letter-card.is-visible {
+      display: block;
+    }
+
+    @keyframes letterUnfoldIn {
+      0% { opacity: 0; transform: translateY(26px) scale(0.94); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .letter-border {
+      position: relative;
+      border: 1.5px solid rgba(139, 24, 29, 0.35);
+      border-radius: 10px;
+      padding: clamp(1.35rem, 3.5vw, 2.25rem) clamp(1.1rem, 3vw, 2rem);
+      overflow: hidden;
+    }
+
+    .letter-corner {
+      position: absolute;
+      width: 44px;
+      height: 44px;
+      color: var(--sindoor);
+      opacity: 0.45;
+      pointer-events: none;
+    }
+    .letter-corner.tl { top: 8px; left: 8px; }
+    .letter-corner.tr { top: 8px; right: 8px; transform: scaleX(-1); }
+    .letter-corner.bl { bottom: 8px; left: 8px; transform: scaleY(-1); }
+    .letter-corner.br { bottom: 8px; right: 8px; transform: scale(-1); }
+
+    .letter-mangalghat {
+      width: 54px;
+      height: 54px;
+      margin: 0 auto 0.45rem;
+      display: block;
+    }
+
+    .letter-mantra {
+      font-family: var(--font-bn-serif);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--sindoor);
+      letter-spacing: 0.08em;
+      margin-bottom: 0.35rem;
+    }
+
+    .letter-border h3 {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.65rem, 3.8vw, 2.35rem);
+      color: var(--sindoor-deep);
+      margin-bottom: 0.75rem;
+    }
+
+    .letter-rule {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      max-width: 260px;
+      margin: 0 auto 1rem;
+    }
+
+    .letter-rule i {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--sindoor), transparent);
+    }
+
+    .letter-rule span {
+      color: var(--mustard);
+      font-size: 1rem;
+    }
+
+    .letter-border p.invite-body {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1rem, 1.75vw, 1.14rem);
+      line-height: 1.9;
+      color: var(--ink);
+      max-width: 510px;
+      margin: 0 auto;
+    }
+
+    .letter-couple-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      margin: 1.35rem auto 0.85rem;
+      padding: 0.55rem 1.75rem;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(224, 159, 36, 0.14), rgba(139, 24, 29, 0.12), rgba(224, 159, 36, 0.14));
+      border: 1px solid rgba(139, 24, 29, 0.35);
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.35rem, 3vw, 1.85rem);
+      font-weight: 700;
+      color: var(--sindoor);
+    }
+
+    .letter-footer-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      font-family: var(--font-bn-serif);
+      font-size: 0.96rem;
+      color: var(--ink-soft);
+    }
+
+    .letter-footer-meta strong {
+      color: var(--sindoor-deep);
+      font-weight: 600;
+    }
+
+    .close-envelope-btn {
+      margin-top: 1.15rem;
+      padding: 0.42rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid rgba(139, 24, 29, 0.35);
+      background: transparent;
+      color: var(--sindoor);
+      font-family: var(--font-bn-serif);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .close-envelope-btn:hover {
+      background: var(--sindoor);
+      color: #fff8ec;
+    }
+
+    .letter-hint {
+      position: relative;
+      z-index: 3;
+      text-align: center;
+      margin-top: 1rem;
+      font-size: 0.92rem;
+      color: var(--sindoor);
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       PAGE 07 — অনুষ্ঠানসূচি | MANDAP TIMELINE + "kola gach.png" & "mandala 5.png"
+       ========================================================================== */
+    .events-bg-mandala {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: min(90vw, 680px);
+      height: min(90vw, 680px);
+      object-fit: contain;
+      filter: invert(1) sepia(1) saturate(2.5) hue-rotate(-30deg);
+      mix-blend-mode: multiply;
+      opacity: 0.14;
+      pointer-events: none;
+    }
+
+    .kola-gach-deco {
+      position: absolute;
+      bottom: -8px;
+      width: clamp(130px, 18vw, 250px);
+      height: auto;
+      z-index: 2;
+      filter: contrast(1.12);
+      mix-blend-mode: multiply;
+      opacity: 0.88;
+      pointer-events: none;
+    }
+
+    .kola-gach-deco.left {
+      left: -12px;
+    }
+
+    .kola-gach-deco.right {
+      right: -12px;
+      transform: scaleX(-1);
+    }
+
+    .mandap-timeline {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0.5rem 0;
+    }
+
+    .mandap-timeline::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 2.5px;
+      background: linear-gradient(180deg, transparent, var(--sindoor) 10%, var(--mustard) 50%, var(--sindoor) 90%, transparent);
+    }
+
+    .mandap-item {
+      position: relative;
+      width: 50%;
+      padding: 0.85rem 2.6rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .mandap-item.left {
+      left: 0;
+      align-items: flex-end;
+      text-align: right;
+    }
+
+    .mandap-item.right {
+      left: 50%;
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    .mandap-node {
+      position: absolute;
+      top: 1.75rem;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 30%, #ffe69a, #e09c20 65%, #b5710c);
+      border: 2.5px solid var(--sindoor);
+      box-shadow:
+        0 0 0 5px var(--ivory),
+        0 0 0 7px rgba(200, 149, 54, 0.35),
+        0 8px 18px rgba(124, 17, 24, 0.24);
+      display: grid;
+      place-items: center;
+      color: var(--sindoor-deep);
+      font-family: var(--font-bn-serif);
+      font-weight: 700;
+      font-size: 0.98rem;
+      z-index: 3;
+    }
+
+    .mandap-item.left .mandap-node {
+      right: -23px;
+    }
+
+    .mandap-item.right .mandap-node {
+      left: -23px;
+    }
+
+    .mandap-card {
+      position: relative;
+      width: 100%;
+      max-width: 390px;
+      background: linear-gradient(155deg, rgba(255, 254, 249, 0.95) 0%, rgba(246, 234, 208, 0.92) 100%);
+      backdrop-filter: blur(8px);
+      border: 1.5px solid rgba(200, 149, 54, 0.72);
+      border-top: 3px solid var(--sindoor);
+      border-radius: 18px;
+      padding: 1.4rem 1.55rem;
+      box-shadow:
+        0 16px 36px rgba(61, 5, 9, 0.1),
+        inset 0 0 0 4px rgba(255, 253, 248, 0.9);
+      transition: transform 0.35s var(--ease-out-expo), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .mandap-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--sindoor);
+      box-shadow: 0 22px 48px rgba(124, 17, 24, 0.16);
+    }
+
+    .mandap-date-pill {
+      display: inline-block;
+      padding: 0.3rem 0.95rem;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--sindoor-bright), var(--sindoor));
+      border: 1px solid rgba(244, 220, 160, 0.4);
+      color: var(--gold-shine);
+      font-family: var(--font-bn-serif);
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 0.65rem;
+      box-shadow: 0 4px 12px rgba(124, 17, 24, 0.18);
+    }
+
+    .mandap-card h3 {
+      font-family: var(--font-bn-serif);
+      font-size: 1.55rem;
+      color: var(--sindoor-deep);
+      line-height: 1.25;
+    }
+
+    .mandap-card .mandap-en {
+      display: block;
+      font-family: var(--font-en-serif);
+      font-style: italic;
+      font-size: 1rem;
+      color: var(--mustard);
+      font-weight: 600;
+      margin-bottom: 0.45rem;
+    }
+
+    .mandap-card p {
+      font-family: var(--font-bn-serif);
+      font-size: 0.98rem;
+      line-height: 1.7;
+      color: var(--ink-soft);
+    }
+
+    /* ==========================================================================
+       PAGE 08 — আমাদের গল্প | ALIGNED CLOTHESLINE ROPES & BOTTOM POT DECOR
+       ========================================================================== */
+    .clothesline-gallery {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .clothesline-row {
+      position: relative;
+      padding-top: 28px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: clamp(1.4rem, 3.2vw, 2.6rem);
+      flex-wrap: wrap;
+    }
+
+    .clothesline-row.bottom-row {
+      margin-top: 2.6rem;
+    }
+
+    .rope-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 56px;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .polaroid-card {
+      position: relative;
+      z-index: 2;
+      width: clamp(220px, 27vw, 275px);
+      background: #ffffff;
+      border-radius: 3px;
+      padding: 12px 12px 20px;
+      border: 1px solid rgba(198, 151, 63, 0.35);
+      box-shadow:
+        0 16px 34px rgba(56, 22, 16, 0.14),
+        0 3px 8px rgba(56, 22, 16, 0.08);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transform-origin: top center;
+      transition: transform 0.45s var(--ease-out-expo), box-shadow 0.45s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .polaroid-card::before {
+      content: '';
+      position: absolute;
+      top: -19px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 11px;
+      height: 28px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, #b8833c, #e3b468, #9c6827);
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+    }
+
+    .polaroid-card.tilt-left {
+      transform: rotate(-4.5deg) translateY(0px);
+      animation: swayLeft 5.8s ease-in-out infinite alternate;
+    }
+
+    .polaroid-card.tilt-center {
+      transform: rotate(-1.5deg) translateY(8px);
+      animation: swayCenter 6.4s ease-in-out infinite alternate;
+    }
+
+    .polaroid-card.tilt-right {
+      transform: rotate(3.8deg) translateY(0px);
+      animation: swayRight 5.6s ease-in-out infinite alternate;
+    }
+
+    .polaroid-card.tilt-bottom {
+      transform: rotate(-2deg) translateY(4px);
+      animation: swayBottom 6s ease-in-out infinite alternate-reverse;
+    }
+
+    @keyframes swayLeft {
+      0% { transform: rotate(-5deg) translateY(0px); }
+      100% { transform: rotate(-2.5deg) translateY(0px); }
+    }
+
+    @keyframes swayCenter {
+      0% { transform: rotate(-2deg) translateY(8px); }
+      100% { transform: rotate(1.5deg) translateY(8px); }
+    }
+
+    @keyframes swayRight {
+      0% { transform: rotate(4.2deg) translateY(0px); }
+      100% { transform: rotate(1.8deg) translateY(0px); }
+    }
+
+    @keyframes swayBottom {
+      0% { transform: rotate(-2.5deg) translateY(4px); }
+      100% { transform: rotate(2deg) translateY(4px); }
+    }
+
+    .polaroid-card:hover {
+      animation-play-state: paused;
+      transform: rotate(0deg) scale(1.06) translateY(-2px);
+      box-shadow: 0 24px 48px rgba(139, 24, 29, 0.22);
+      z-index: 6;
+    }
+
+    .polaroid-photo-wrap {
+      width: 100%;
+      aspect-ratio: 3 / 3.6;
+      background: linear-gradient(145deg, #f3d79b, #dfaa4c);
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+    }
+
+    .polaroid-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+
+    .polaroid-title {
+      margin-top: 0.9rem;
+      font-family: var(--font-bn-serif);
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--sindoor-deep);
+    }
+
+    .polaroid-date {
+      margin-top: 0.18rem;
+      font-family: var(--font-en-serif);
+      font-style: italic;
+      font-size: 0.95rem;
+      color: var(--ink-soft);
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 800;
+      background: rgba(26, 6, 8, 0.88);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+
+    .lightbox.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .lightbox-content {
+      max-width: 560px;
+      width: 100%;
+      background: var(--ivory);
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
+      transform: scale(0.92);
+      transition: transform 0.4s var(--ease-out-expo);
+    }
+
+    .lightbox.open .lightbox-content {
+      transform: scale(1);
+    }
+
+    .lightbox-content img {
+      width: 100%;
+      max-height: 58vh;
+      object-fit: contain;
+      display: block;
+      background: var(--cream);
+    }
+
+    .lightbox-copy {
+      padding: 1.35rem 1.6rem 1.6rem;
+      text-align: center;
+    }
+
+    .lightbox-copy small {
+      color: var(--sindoor);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    .lightbox-copy h3 {
+      font-family: var(--font-bn-serif);
+      font-size: 1.55rem;
+      margin: 0.25rem 0 0.5rem;
+      color: var(--ink);
+    }
+
+    .lightbox-copy p {
+      font-family: var(--font-bn-serif);
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: var(--ink-soft);
+    }
+
+    #closeLightbox {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.5rem;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold-light);
+      background: rgba(92, 13, 17, 0.8);
+      color: #fff;
+      font-size: 1.6rem;
+      cursor: pointer;
+    }
+
+    /* ==========================================================================
+       PAGE 09 — কোথায় | VENUE & MAP
+       ========================================================================== */
+    .venue-card {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 960px;
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      background: linear-gradient(145deg, #fffef9 0%, #faf1de 100%);
+      border: 2px solid var(--gold);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow:
+        0 26px 58px rgba(61, 5, 9, 0.14),
+        0 0 0 5px rgba(244, 220, 160, 0.28);
+    }
+
+    .venue-details {
+      padding: clamp(1.75rem, 4vw, 2.75rem);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 0.65rem;
+    }
+
+    .venue-emblem {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--cream);
+      border: 1.5px solid var(--sindoor);
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      color: var(--sindoor);
+      margin-bottom: 0.35rem;
+    }
+
+    .venue-details h3 {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      color: var(--sindoor);
+    }
+
+    .venue-details p {
+      font-family: var(--font-bn-serif);
+      font-size: 1.08rem;
+      line-height: 1.65;
+    }
+
+    .venue-details small {
+      color: var(--ink-soft);
+      margin-bottom: 0.75rem;
+    }
+
+    .map-wrap {
+      min-height: 310px;
+      background: var(--cream);
+    }
+
+    .map-wrap iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 310px;
+      border: 0;
+      display: block;
+    }
+
+    /* ==========================================================================
+       PAGE 10 — আসবেন কিন্তু! | GRAND CLOSING
+       ========================================================================== */
+    .closing-section {
+      text-align: center;
+    }
+
+    .closing-bg-mandala {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      mix-blend-mode: screen;
+      opacity: 0.25;
+      pointer-events: none;
+    }
+
+    .closing-content {
+      max-width: 680px;
+      position: relative;
+      z-index: 4;
+    }
+
+    .closing-content h2 {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(2.35rem, 5.5vw, 3.8rem);
+    }
+
+    .closing-content h2 em {
+      color: var(--gold-light);
+    }
+
+    .closing-message {
+      margin-top: 1.25rem;
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.05rem, 2vw, 1.32rem);
+      line-height: 1.85;
+      color: #faeed7;
+    }
+
+    .closing-names {
+      margin: 1.75rem 0 0.5rem;
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.85rem, 4vw, 2.6rem);
+      font-weight: 700;
+      color: var(--gold-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+    }
+
+    .closing-gatchara {
+      width: clamp(170px, 24vw, 240px);
+      height: auto;
+      margin: 0.95rem auto 1.1rem;
+      display: block;
+      border-radius: 16px;
+      border: 2px solid rgba(244, 220, 160, 0.65);
+      box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.42),
+        0 0 32px rgba(244, 220, 160, 0.2);
+    }
+
+    .closing-date {
+      font-family: var(--font-bn-serif);
+      font-size: 1.15rem;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.75rem;
+    }
+
+    .thankyou {
+      font-size: 1rem;
+      color: rgba(255, 248, 236, 0.85);
+      margin-bottom: 1.75rem;
+    }
+
+    .restart-button {
+      padding: 0.7rem 1.5rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--gold-light);
+      background: rgba(255, 248, 236, 0.1);
+      color: var(--gold-light);
+      font-family: var(--font-bn-serif);
+      font-size: 0.98rem;
+      cursor: pointer;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .restart-button:hover {
+      background: var(--gold-light);
+      color: var(--sindoor-deep);
+    }
+
+    .site-footer {
+      background: #36070a;
+      color: var(--gold-light);
+      padding: 1.1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-family: var(--font-bn-serif);
+      font-size: 0.92rem;
+      border-top: 1px solid rgba(237, 211, 155, 0.22);
+    }
+
+    /* ==========================================================================
+       FLOATING CONTROLS (MUSIC + LANGUAGE TOGGLE)
+       ========================================================================== */
+    .floating-controls {
+      position: fixed;
+      top: clamp(0.75rem, 2vw, 1.25rem);
+      left: clamp(0.75rem, 2vw, 1.4rem);
+      right: clamp(0.75rem, 2vw, 1.4rem);
+      z-index: 180;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .control-pill {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      background: rgba(61, 5, 9, 0.78);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(244, 220, 160, 0.52);
+      color: var(--gold-shine);
+      font-family: var(--font-bn-serif);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+      transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+    }
+
+    .control-pill:hover {
+      transform: translateY(-2px);
+      background: rgba(124, 17, 24, 0.92);
+      border-color: var(--gold-light);
+    }
+
+    .control-pill .pulse-note {
+      display: inline-block;
+      transition: transform 0.3s ease;
+    }
+
+    .control-pill.is-playing .pulse-note {
+      animation: noteBounce 1.4s ease-in-out infinite;
+    }
+
+    @keyframes noteBounce {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-2px) scale(1.15); }
+    }
+
+    /* Personalized Letter Salutation */
+    .letter-guest-greeting {
+      display: none;
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.04rem, 1.8vw, 1.18rem);
+      font-weight: 700;
+      color: var(--sindoor);
+      margin-bottom: 0.55rem;
+    }
+
+    .letter-guest-greeting.is-active {
+      display: block;
+    }
+
+    /* ==========================================================================
+       VENUE TRAVEL, DRESS CODE & SHARE STRIP
+       ========================================================================== */
+    .venue-info-strip {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 960px;
+      margin-top: 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+
+    .venue-info-chip {
+      background: rgba(255, 253, 248, 0.88);
+      backdrop-filter: blur(8px);
+      border: 1.5px solid rgba(200, 149, 54, 0.45);
+      border-radius: 16px;
+      padding: 1.1rem 1.2rem;
+      text-align: left;
+      box-shadow: 0 12px 28px rgba(61, 5, 9, 0.08);
+    }
+
+    .venue-info-chip span.chip-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: var(--font-bn-serif);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--sindoor);
+      letter-spacing: 0.04em;
+      margin-bottom: 0.35rem;
+    }
+
+    .venue-info-chip p {
+      font-family: var(--font-bn-serif);
+      font-size: 0.94rem;
+      line-height: 1.6;
+      color: var(--ink-soft);
+    }
+
+    .venue-chip-btn {
+      margin-top: 0.55rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.42rem 0.95rem;
+      border-radius: 999px;
+      border: 1px solid var(--sindoor);
+      background: transparent;
+      color: var(--sindoor);
+      font-family: var(--font-bn-serif);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .venue-chip-btn:hover {
+      background: var(--sindoor);
+      color: #fff8ec;
+    }
+
+    /* ==========================================================================
+       PAGE 10 — উপস্থিতি ও আশীর্বাদ | RSVP & BLESSINGS WALL
+       ========================================================================== */
+    .rsvp-layout {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 980px;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: clamp(1.5rem, 3.5vw, 2.5rem);
+      align-items: stretch;
+    }
+
+    .rsvp-card,
+    .blessings-card {
+      background: linear-gradient(155deg, #fffef9 0%, #faf0da 100%);
+      border: 1.5px solid rgba(200, 149, 54, 0.58);
+      border-radius: 20px;
+      padding: clamp(1.4rem, 3vw, 2rem);
+      box-shadow:
+        0 20px 46px rgba(61, 5, 9, 0.1),
+        inset 0 0 0 4px rgba(255, 253, 248, 0.85);
+    }
+
+    .rsvp-card h3,
+    .blessings-card h3 {
+      font-family: var(--font-bn-serif);
+      font-size: 1.45rem;
+      color: var(--sindoor);
+      margin-bottom: 1rem;
+    }
+
+    .rsvp-field {
+      margin-bottom: 0.95rem;
+      text-align: left;
+    }
+
+    .rsvp-field label {
+      display: block;
+      font-family: var(--font-bn-serif);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 0.35rem;
+    }
+
+    .rsvp-field input,
+    .rsvp-field select,
+    .rsvp-field textarea {
+      width: 100%;
+      padding: 0.68rem 0.9rem;
+      border-radius: 10px;
+      border: 1.5px solid rgba(200, 149, 54, 0.52);
+      background: #fffdf8;
+      color: var(--ink);
+      font-family: var(--font-bn-sans);
+      font-size: 0.96rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .rsvp-field input:focus,
+    .rsvp-field select:focus,
+    .rsvp-field textarea:focus {
+      outline: none;
+      border-color: var(--sindoor);
+      box-shadow: 0 0 0 3px rgba(124, 17, 24, 0.12);
+    }
+
+    .rsvp-row-2 {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 0.75rem;
+    }
+
+    .rsvp-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-top: 0.6rem;
+    }
+
+    .btn-sindoor {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.72rem 1.4rem;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(135deg, var(--sindoor-bright), var(--sindoor));
+      color: var(--gold-shine);
+      font-family: var(--font-bn-serif);
+      font-size: 0.98rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(124, 17, 24, 0.24);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-sindoor:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(124, 17, 24, 0.32);
+    }
+
+    .rsvp-status-msg {
+      margin-top: 0.7rem;
+      font-family: var(--font-bn-serif);
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--banana-leaf);
+      min-height: 1.3em;
+    }
+
+    .blessings-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      max-height: 360px;
+      overflow-y: auto;
+      padding-right: 0.25rem;
+    }
+
+    .blessing-item {
+      background: rgba(255, 253, 248, 0.92);
+      border: 1px solid rgba(200, 149, 54, 0.38);
+      border-left: 3.5px solid var(--sindoor);
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+      text-align: left;
+    }
+
+    .blessing-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .blessing-head strong {
+      font-family: var(--font-bn-serif);
+      font-size: 1rem;
+      color: var(--sindoor-deep);
+    }
+
+    .blessing-tag {
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.16rem 0.55rem;
+      border-radius: 999px;
+      background: var(--cream);
+      color: var(--sindoor);
+      border: 1px solid rgba(200, 149, 54, 0.4);
+    }
+
+    .blessing-item p {
+      font-family: var(--font-bn-serif);
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: var(--ink-soft);
+    }
+
+    /* Closing Share & Personalized Guest Link Builder */
+    .closing-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .guest-link-box {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 0.85rem 1rem;
+      border-radius: 16px;
+      background: rgba(255, 248, 236, 0.09);
+      border: 1px solid rgba(244, 220, 160, 0.32);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .guest-link-box input {
+      flex: 1 1 180px;
+      min-width: 0;
+      padding: 0.5rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid rgba(244, 220, 160, 0.45);
+      background: rgba(61, 5, 9, 0.55);
+      color: #fff8ec;
+      font-family: var(--font-bn-sans);
+      font-size: 0.88rem;
+    }
+
+    .guest-link-box input::placeholder {
+      color: rgba(244, 220, 160, 0.72);
+    }
+
+    .guest-link-feedback {
+      width: 100%;
+      font-size: 0.82rem;
+      color: var(--gold-shine);
+      min-height: 1.1em;
+    }
+
+    /* ==========================================================================
+       COMPREHENSIVE TABLET & MOBILE RESPONSIVE ADAPTATIONS
+       ========================================================================== */
+    @media (max-width: 820px) {
+      .portrait-layout {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .portrait-layout.reverse .portrait-art {
+        order: 0;
+      }
+      .portrait-copy .body-copy {
+        margin-inline: auto;
+      }
+      .kola-gach-deco {
+        width: 110px;
+        opacity: 0.35;
+      }
+    }
+
+    @media (max-width: 780px) {
+      .venue-card {
+        grid-template-columns: 1fr;
+      }
+      .venue-details {
+        align-items: center;
+        text-align: center;
+      }
+      .venue-info-strip,
+      .rsvp-layout {
+        grid-template-columns: 1fr;
+      }
+      .venue-info-chip {
+        text-align: center;
+      }
+      .rsvp-row-2 {
+        grid-template-columns: 1fr;
+      }
+      .map-wrap,
+      .map-wrap iframe {
+        min-height: 260px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .date-layout {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2rem;
+      }
+      .calendar-art {
+        max-width: 340px;
+        margin: 0 auto;
+      }
+      .mandap-timeline::before {
+        left: 22px;
+        transform: none;
+      }
+      .mandap-item {
+        width: 100%;
+        padding: 0.75rem 0 0.75rem 3.5rem;
+      }
+      .mandap-item.left,
+      .mandap-item.right {
+        left: 0;
+        align-items: flex-start;
+        text-align: left;
+      }
+      .mandap-item.left .mandap-node,
+      .mandap-item.right .mandap-node {
+        left: 0;
+        right: auto;
+      }
+      .mandap-card {
+        max-width: 100%;
+      }
+      .rope-svg {
+        display: none;
+      }
+      .clothesline-row {
+        padding-top: 0.75rem;
+        gap: 2.2rem;
+      }
+      .clothesline-row.bottom-row {
+        margin-top: 2.2rem;
+      }
+      .bottom-decor-pot {
+        width: 82px;
+        opacity: 0.55;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .family-side-mandala {
+        width: 250px;
+        height: 250px;
+      }
+      .family-side-mandala img {
+        opacity: 0.16;
+      }
+      .family-split {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+      }
+      .family-side.left,
+      .family-side.right {
+        text-align: center;
+      }
+      .family-center-divider {
+        flex-direction: row;
+        min-height: auto;
+        width: 70%;
+        margin: 0 auto;
+      }
+      .family-center-divider i {
+        height: 1.5px;
+        width: auto;
+      }
+      .family-center-divider span {
+        padding: 0 0.85rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .chapter {
+        padding: 3.75rem 1.35rem 4.25rem;
+      }
+      .chapter-dots {
+        right: 0.35rem;
+        gap: 0.45rem;
+      }
+      .chapter-dots button {
+        width: 6.5px;
+        height: 6.5px;
+      }
+      .hanging-lamp {
+        width: 58px;
+      }
+      .hanging-lamp.left {
+        left: 0.35rem;
+      }
+      .hanging-lamp.right {
+        right: 0.35rem;
+      }
+      .top-garland {
+        width: 92px;
+      }
+      .window-stage {
+        width: min(78vw, 310px);
+      }
+      .envelope-closed-box {
+        aspect-ratio: 1.32 / 1;
+      }
+      .wax-seal {
+        width: 76px;
+        height: 76px;
+      }
+      .envelope-bottom-couple {
+        font-size: 0.84rem;
+        bottom: 10px;
+      }
+      .letter-card {
+        padding: 8px;
+      }
+      .letter-border {
+        padding: 1.25rem 0.9rem;
+      }
+      .letter-corner {
+        width: 30px;
+        height: 30px;
+      }
+      .countdown {
+        gap: 0.5rem;
+      }
+      .countdown div {
+        padding: 0.7rem 0.25rem;
+      }
+      .polaroid-card {
+        width: min(76vw, 270px);
+      }
+      .polaroid-card.tilt-center {
+        transform: rotate(-1.5deg) translateY(0px);
+      }
+      .site-footer {
+        justify-content: center;
+        text-align: center;
+        padding: 1rem;
+      }
+      .control-pill {
+        padding: 0.36rem 0.72rem;
+        font-size: 0.78rem;
+      }
+      .chapter-dots button::after {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body class="locked">
+  <div class="paper-grain" aria-hidden="true"></div>
+  <canvas id="petalCanvas" class="ambient-particles" aria-hidden="true"></canvas>
+
+  <!-- ========================================================================
+       ENTRY SCREEN — "invitation/bg design.png" ROTATING BEHIND ENVELOPE
+       ======================================================================== -->
+  <div id="entry" class="entry-screen" aria-label="বিয়ের নিমন্ত্রণপত্র">
+    <img class="entry-bg-mandala-img" src="invitation/bg%20design.png" alt="" aria-hidden="true">
+
+    <div class="entry-topline" id="entryTopline">✦ সাদর নিমন্ত্রণ ✦</div>
+
+    <button class="entry-card" id="enterSite" aria-label="শুভ পরিণয় নিমন্ত্রণপত্র খুলুন">
+      <svg class="entry-envelope-svg" viewBox="0 0 540 375" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="envBody" x1="0" y1="0" x2="540" y2="375" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ffffff"></stop>
+            <stop offset="100%" stop-color="#f2ece1"></stop>
+          </linearGradient>
+          <linearGradient id="envFlap" x1="270" y1="0" x2="270" y2="235" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ffffff"></stop>
+            <stop offset="100%" stop-color="#f7f2e8"></stop>
+          </linearGradient>
+          <filter id="flapShadow" x="-10%" y="-10%" width="120%" height="130%">
+            <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#4a1c17" flood-opacity="0.16"></feDropShadow>
+          </filter>
+        </defs>
+
+        <rect width="540" height="375" rx="6" fill="url(#envBody)"></rect>
+        <path d="M0 375 L210 205 M540 375 L330 205" stroke="#e4dccb" stroke-width="1.5"></path>
+        <path d="M0 375 L270 185 L540 375" fill="#f9f5ed" stroke="#e2d9c6" stroke-width="1.2"></path>
+        <path d="M8 10 L270 232 L532 10" stroke="#e3d5b8" stroke-width="14" stroke-dasharray="4 7" stroke-linecap="round"></path>
+        <path d="M12 12 L270 229 L528 12" stroke="#cbb894" stroke-width="2" stroke-dasharray="2 9"></path>
+        <path d="M0 0 L540 0 L270 224 Z" fill="url(#envFlap)" filter="url(#flapShadow)"></path>
+      </svg>
+
+      <div class="entry-mandala-seal">
+        <svg viewBox="0 0 220 220" fill="none" aria-hidden="true">
+          <circle cx="110" cy="110" r="104" fill="rgba(255,255,255,0.88)" stroke="#d9382e" stroke-width="1.2"></circle>
+          <g stroke="#d9382e" stroke-width="1.1" fill="rgba(255,248,245,0.92)">
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(22.5 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(45 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(67.5 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(90 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(112.5 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(135 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(157.5 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(180 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(202.5 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(225 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(247.5 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(270 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(292.5 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(315 110 110)"></path>
+            <path d="M110 6 Q122 24 110 38 Q98 24 110 6 Z" transform="rotate(337.5 110 110)"></path>
+          </g>
+          <circle cx="110" cy="110" r="78" fill="#ffffff" stroke="#d9382e" stroke-width="1.5" stroke-dasharray="3 3"></circle>
+          <circle cx="110" cy="110" r="68" fill="#d31919" stroke="#ffffff" stroke-width="2"></circle>
+          <circle cx="110" cy="110" r="63" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="1"></circle>
+        </svg>
+        <span class="entry-seal-text">শুভ<br>পরিণয়</span>
+      </div>
+    </button>
+
+    <div class="entry-couple-strip">অঙ্কিতা &amp; রমেশ</div>
+    <p class="entry-hint">CLICK TO OPEN</p>
+  </div>
+
+  <!-- ========================================================================
+       MAIN WEBSITE — EXACTLY 10 SCROLLABLE CHAPTERS
+       ======================================================================== -->
+  <main id="site" class="site-shell" aria-hidden="true">
+    <div class="reading-progress"><span id="progressBar"></span></div>
+
+    <div class="floating-controls">
+      <button type="button" class="control-pill" id="musicToggle" aria-label="এলো এলো গান চালু বা বন্ধ করুন">
+        <span class="pulse-note" aria-hidden="true">♪</span>
+        <span id="musicLabel">এলো এলো শুনুন</span>
+      </button>
+      <button type="button" class="control-pill" id="langToggle" aria-label="Switch language between Bengali and English">
+        <span id="langLabel">EN</span>
+      </button>
+    </div>
+
+    <nav class="chapter-dots" id="chapterDots" aria-label="অধ্যায় নির্দেশক"></nav>
+
+    <!-- PAGE 01 — শুভ পরিণয় | "lamp.png" + "mandala 3.png" + "background.png" -->
+    <section class="chapter welcome" id="welcome" data-chapter="01" data-name="শুভ পরিণয়">
+      <div class="welcome-backdrop" aria-hidden="true"></div>
+      <img class="welcome-backdrop-img" src="invitation/background.png" alt="" aria-hidden="true">
+      <div class="welcome-bokeh" aria-hidden="true"></div>
+      <div class="welcome-vignette" aria-hidden="true"></div>
+
+      <img class="hanging-lamp left deco-screen" src="invitation/lamp.png" alt="" aria-hidden="true">
+      <img class="hanging-lamp right deco-screen" src="invitation/lamp.png" alt="" aria-hidden="true">
+
+      <div class="welcome-mandala-wrap" aria-hidden="true">
+        <img class="welcome-mandala-img" src="invitation/mandala%203.png" alt="">
+      </div>
+
+      <div class="welcome-copy">
+        <p class="welcome-title-bn">॥ শুভ পরিণয় ॥</p>
+        <h1 class="welcome-names">
+          <span class="stagger-name">অঙ্কিতা</span>
+          <em>&amp;</em>
+          <span class="stagger-name">রমেশ</span>
+        </h1>
+        <div class="gold-rule"><i></i><span>❀</span><i></i></div>
+        <p class="welcome-line">দুটি হৃদয়, দুটি পরিবার — ভালোবাসা ও আশীর্বাদে শুরু হচ্ছে এক নতুন পথচলা</p>
+      </div>
+
+      <div class="welcome-bottom">
+        <span>নিচে স্ক্রল করুন</span>
+        <b>↓</b>
+      </div>
+    </section>
+
+    <!-- PAGE 02 — কনে | Top "ganda ful.png" + Bottom "decor element.png" -->
+    <section class="chapter bride-section paper-section" id="bride" data-chapter="02" data-name="কনে">
+      <img class="top-garland left deco-multiply" src="invitation/ganda%20ful.png" alt="" aria-hidden="true">
+      <img class="bottom-decor-pot right deco-multiply" src="invitation/decor%20element.png" alt="" aria-hidden="true">
+
+      <div class="section-inner portrait-layout">
+        <div class="portrait-art bride-art" id="brideArt">
+          <div class="window-stage" id="brideStage" role="button" tabindex="0" aria-label="কনের ভিডিও পুনরায় চালু করুন">
+            <img class="window-bg-img" src="invitation/window.png" alt="">
+            <div class="window-character-slot">
+              <video class="character-video" id="koneVideo" src="invitation/kone%20vdo.mp4" poster="invitation/kone.png" autoplay="" loop="" muted="" playsinline="" preload="auto"></video>
+            </div>
+          </div>
+          <p class="portrait-tap-hint">ভিডিও পুনরায় দেখতে ট্যাপ করুন ↺</p>
+        </div>
+
+        <div class="portrait-copy">
+          <p class="sub-role">আমাদের আদরের মেয়ে</p>
+          <h2>অঙ্কিতা রাউত</h2>
+          <p class="english-name">Ankita Rout</p>
+          <div class="ornament-divider">❧ ❀ ❧</div>
+          <p class="body-copy">নতুন জীবনের আঙিনায় পা রাখতে চলেছে সকলের আশীর্বাদ সঙ্গে নিয়ে।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 03 — বর | Bottom "decor element.png" + Top "lamp.png" -->
+    <section class="chapter groom-section red-section" id="groom" data-chapter="03" data-name="বর">
+      <img class="bottom-decor-pot left deco-screen" src="invitation/decor%20element.png" alt="" aria-hidden="true">
+      <img class="hanging-lamp right deco-screen" src="invitation/lamp.png" alt="" aria-hidden="true">
+
+      <div class="section-inner portrait-layout reverse">
+        <div class="portrait-art groom-art" id="groomArt">
+          <div class="window-stage" id="groomStage" role="button" tabindex="0" aria-label="বরের ভিডিও পুনরায় চালু করুন">
+            <img class="window-bg-img" src="invitation/window.png" alt="">
+            <div class="window-character-slot">
+              <video class="character-video" id="borVideo" src="invitation/bor%20vdo.mp4" poster="invitation/bor.png" autoplay="" loop="" muted="" playsinline="" preload="auto"></video>
+            </div>
+          </div>
+          <p class="portrait-tap-hint">ভিডিও পুনরায় দেখতে ট্যাপ করুন ↺</p>
+        </div>
+
+        <div class="portrait-copy">
+          <p class="sub-role">আমাদের স্নেহের ছেলে</p>
+          <h2>রমেশ দাস</h2>
+          <p class="english-name">Ramesh Das</p>
+          <div class="ornament-divider light">❧ ✦ ❧</div>
+          <p class="body-copy">আজ নতুন অধ্যায়ের শুরুতে প্রস্তুত জীবনের সবচেয়ে সুন্দর যাত্রার জন্য।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 04 — দুই পরিবার | FULL CIRCLE 50% MANDALAS + "gold elements.png" -->
+    <section class="chapter family-section paper-section" id="families" data-chapter="04" data-name="দুই পরিবার">
+      <div class="family-side-mandala left" aria-hidden="true">
+        <img src="invitation/bg%20design.png" alt="">
+      </div>
+      <div class="family-side-mandala right" aria-hidden="true">
+        <img src="invitation/bg%20design.png" alt="">
+      </div>
+
+      <div class="section-heading">
+        <p class="eyebrow">দুটি বাড়ির গল্প আজ এক সুতোয়</p>
+        <div class="ornament-divider">❧ ❀ ❧</div>
+      </div>
+
+      <div class="family-split">
+        <div class="family-side left">
+          <span class="side-tag">কনে পক্ষ</span>
+          <h3>রাউত পরিবার</h3>
+          <div class="parent-entry">
+            <span>বাবা</span>
+            <strong>চিন্ময় রাউত</strong>
+          </div>
+          <div class="parent-entry">
+            <span>মা</span>
+            <strong>রাণুশ্রী রাউত</strong>
+          </div>
+          <small class="family-residence">দেরিয়াচক, ভোগপুর, পূর্ব মেদিনীপুর, পশ্চিমবঙ্গ</small>
+        </div>
+
+        <div class="family-center-divider" aria-hidden="true">
+          <i></i>
+          <span>❀</span>
+          <i></i>
+        </div>
+
+        <div class="family-side right">
+          <span class="side-tag">বর পক্ষ</span>
+          <h3>দাস পরিবার</h3>
+          <div class="parent-entry">
+            <span>বাবা</span>
+            <strong>গুরুপদ দাস</strong>
+          </div>
+          <div class="parent-entry">
+            <span>মা</span>
+            <strong>রুমা রানী দাস</strong>
+          </div>
+          <small class="family-residence">কুলথা, খেজুরি, পূর্ব মেদিনীপুর, পশ্চিমবঙ্গ</small>
+        </div>
+      </div>
+
+      <img class="family-gold-flourish" src="invitation/gold%20elements.png" alt="" aria-hidden="true">
+    </section>
+
+    <!-- PAGE 05 — শুভ দিন | "lamp.png" + "mandala 3.png" + COUNTDOWN -->
+    <section class="chapter date-section red-section" id="date" data-chapter="05" data-name="শুভ দিন">
+      <img class="hanging-lamp left deco-screen" src="invitation/lamp.png" alt="" aria-hidden="true">
+      <img class="hanging-lamp right deco-screen" src="invitation/lamp.png" alt="" aria-hidden="true">
+
+      <div class="section-heading">
+        <p class="eyebrow light">সেই শুভ মুহূর্তের অপেক্ষায়</p>
+        <h2>শুভ দিন</h2>
+        <div class="ornament-divider light">❧ ✦ ❧</div>
+      </div>
+
+      <div class="date-layout">
+        <div class="calendar-wrap">
+          <img class="calendar-behind-mandala deco-screen" src="invitation/mandala%203.png" alt="" aria-hidden="true">
+          <div class="calendar-art">
+            <div class="calendar-top">THE WEDDING DAY</div>
+            <div class="calendar-month">DECEMBER 2031</div>
+            <div class="calendar-day">১০</div>
+            <div class="calendar-bengali">২৩ অগ্রহায়ণ ১৪৩৮</div>
+            <div class="calendar-weekday">রবিবার · Sunday</div>
+          </div>
+        </div>
+
+        <div class="countdown-panel">
+          <p class="eyebrow light">অপেক্ষার প্রহর গুনছি</p>
+          <h3 id="countdownHeading">আর মাত্র...</h3>
+          <div class="countdown" id="countdown">
+            <div><b id="days">৪১</b><small>দিন</small></div>
+            <div><b id="hours">১৭</b><small>ঘণ্টা</small></div>
+            <div><b id="minutes">৩০</b><small>মিনিট</small></div>
+            <div><b id="seconds">০১</b><small>সেকেন্ড</small></div>
+          </div>
+          <p class="wedding-time">সন্ধ্যা ৭:০০ টা · 7:00 PM</p>
+          <button class="outline-gold" id="calendarBtn">ক্যালেন্ডারে যোগ করুন ↗</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 06 — নিমন্ত্রণপত্র | CLEAN ROYAL ENVELOPE + BOTTOM "decor element.png" -->
+    <section class="chapter invitation-section cream-section" id="invitation" data-chapter="06" data-name="নিমন্ত্রণপত্র">
+      <img class="bottom-decor-pot left deco-multiply" src="invitation/decor%20element.png" alt="" aria-hidden="true">
+      <img class="bottom-decor-pot right deco-multiply" src="invitation/decor%20element.png" alt="" aria-hidden="true">
+
+      <div class="section-heading">
+        <h2>নিমন্ত্রণপত্র</h2>
+      </div>
+
+      <div class="letter-stage">
+        <div class="envelope-closed-box" id="envelopeBox" role="button" tabindex="0" aria-label="নিমন্ত্রণপত্র খুলুন">
+          <div class="envelope-flap"></div>
+
+          <svg class="envelope-decor-svg" viewBox="0 0 680 450" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 450 L275 240 M680 450 L405 240" stroke="rgba(237, 211, 155, 0.35)" stroke-width="1.5"></path>
+            <path d="M0 450 L340 225 L680 450" fill="rgba(68, 5, 8, 0.42)" stroke="rgba(237, 211, 155, 0.55)" stroke-width="1.6"></path>
+            <path d="M2 2 L340 260 L678 2" stroke="#edd39b" stroke-width="3"></path>
+            <path d="M18 2 L340 246 L662 2" stroke="rgba(237, 211, 155, 0.6)" stroke-width="1.4" stroke-dasharray="6 4"></path>
+            <path d="M24 426 Q24 396 54 396 M24 426 Q54 426 54 396" stroke="rgba(237, 211, 155, 0.45)" stroke-width="1.5"></path>
+            <path d="M656 426 Q656 396 626 396 M656 426 Q626 426 626 396" stroke="rgba(237, 211, 155, 0.45)" stroke-width="1.5"></path>
+          </svg>
+
+          <div class="envelope-front-label">
+            <span>॥ সাদর আমন্ত্রণ ॥</span>
+            <strong>শুভ পরিণয়</strong>
+          </div>
+
+          <button type="button" class="wax-seal" id="openLetter" aria-label="নিমন্ত্রণপত্র খুলুন">
+            <small>খুলুন</small>
+          </button>
+
+          <div class="envelope-bottom-couple">অঙ্কিতা &amp; রমেশ</div>
+        </div>
+
+        <article class="letter-card" id="letterCard">
+          <div class="letter-border">
+            <svg class="letter-corner tl" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M2 46 V14 Q2 2 14 2 H46" stroke="currentColor" stroke-width="2"></path>
+              <circle cx="14" cy="14" r="5" stroke="currentColor" stroke-width="1.5"></circle>
+              <path d="M22 14 Q30 14 34 8 M14 22 Q14 30 8 34" stroke="currentColor" stroke-width="1.5"></path>
+            </svg>
+            <svg class="letter-corner tr" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M2 46 V14 Q2 2 14 2 H46" stroke="currentColor" stroke-width="2"></path>
+              <circle cx="14" cy="14" r="5" stroke="currentColor" stroke-width="1.5"></circle>
+              <path d="M22 14 Q30 14 34 8 M14 22 Q14 30 8 34" stroke="currentColor" stroke-width="1.5"></path>
+            </svg>
+            <svg class="letter-corner bl" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M2 46 V14 Q2 2 14 2 H46" stroke="currentColor" stroke-width="2"></path>
+              <circle cx="14" cy="14" r="5" stroke="currentColor" stroke-width="1.5"></circle>
+              <path d="M22 14 Q30 14 34 8 M14 22 Q14 30 8 34" stroke="currentColor" stroke-width="1.5"></path>
+            </svg>
+            <svg class="letter-corner br" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M2 46 V14 Q2 2 14 2 H46" stroke="currentColor" stroke-width="2"></path>
+              <circle cx="14" cy="14" r="5" stroke="currentColor" stroke-width="1.5"></circle>
+              <path d="M22 14 Q30 14 34 8 M14 22 Q14 30 8 34" stroke="currentColor" stroke-width="1.5"></path>
+            </svg>
+
+            <svg class="letter-mangalghat" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M32 6 C25 14 25 22 32 25 C39 22 39 14 32 6 Z" fill="#c97d2c" stroke="#8b181d" stroke-width="1.5"></path>
+              <path d="M26 24 Q14 14 10 22 Q18 26 26 26 Z" fill="#2d5a36"></path>
+              <path d="M38 24 Q50 14 54 22 Q46 26 38 26 Z" fill="#2d5a36"></path>
+              <path d="M22 26 H42 L39 32 C47 36 48 50 38 56 H26 C16 50 17 36 25 32 Z" fill="#d9822b" stroke="#8b181d" stroke-width="1.8"></path>
+              <path d="M32 37 V49 M27 42 H37" stroke="#8b181d" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+
+            <p class="letter-mantra">॥ শ্রীশ্রীপ্রজাপতয়ে নমঃ ॥</p>
+            <h3>শুভ বিবাহের সাদর আমন্ত্রণ</h3>
+            <div class="letter-rule"><i></i><span>❀</span><i></i></div>
+
+            <p class="letter-guest-greeting" id="letterGuestGreeting"></p>
+            <p class="invite-body">পরম করুণাময়ের অশেষ আশীর্বাদে রাউত ও দাস পরিবারের পক্ষ থেকে আমাদের প্রিয় <strong>অঙ্কিতা</strong> ও <strong>রমেশ</strong>-এর শুভ পরিণয় উপলক্ষে আপনাকে ও আপনার পরিবারকে সাদর আমন্ত্রণ জানাই। আপনাদের সস্নেহ উপস্থিতি ও আশীর্বাদ এই শুভ অনুষ্ঠানকে আরও মহিমান্বিত করে তুলবে।</p>
+
+            <div class="letter-couple-badge">
+              <span>অঙ্কিতা</span>
+              <b>&amp;</b>
+              <span>রমেশ</span>
+            </div>
+
+            <div class="letter-footer-meta">
+              <strong>১০ ডিসেম্বর ২০৩১ · ২৩ অগ্রহায়ণ ১৪৩৮ (রবিবার, সন্ধ্যা ৭:০০ টা)</strong>
+              <span>হোটেল ডলফিন · দিঘা সংলগ্ন, পূর্ব মেদিনীপুর</span>
+            </div>
+
+            <button type="button" class="close-envelope-btn" id="closeLetter">খামটি আবার বন্ধ করুন ↺</button>
+          </div>
+        </article>
+      </div>
+      <p class="letter-hint" id="letterHint">খামে স্পর্শ করে নিমন্ত্রণপত্র খুলুন</p>
+    </section>
+
+    <!-- PAGE 07 — অনুষ্ঠানসূচি | MANDAP TIMELINE + "kola gach.png" & "mandala 5.png" -->
+    <section class="chapter events-section paper-section" id="events" data-chapter="07" data-name="অনুষ্ঠানসূচি">
+      <img class="events-bg-mandala" src="invitation/mandala%205.png" alt="" aria-hidden="true">
+
+      <img class="kola-gach-deco left" src="invitation/kola%20gach.png" alt="" aria-hidden="true">
+      <img class="kola-gach-deco right" src="invitation/kola%20gach.png" alt="" aria-hidden="true">
+
+      <div class="section-heading">
+        <p class="eyebrow">আনন্দের দিনগুলি</p>
+        <h2>অনুষ্ঠান <em>সূচি</em></h2>
+        <div class="ornament-divider">❧ ❀ ❧</div>
+      </div>
+
+      <div class="mandap-timeline">
+        <div class="mandap-item left">
+          <div class="mandap-node">০১</div>
+          <article class="mandap-card">
+            <span class="mandap-date-pill">৭ ডিসেম্বর ২০৩১ · দুপুর ১:০০ টা</span>
+            <h3>আইবুড়োভাত</h3>
+            <span class="mandap-en">Aiburo Bhaat</span>
+            <p>বিয়ের আগে আপনজনদের স্নেহ, আশীর্বাদ ও হাসি-গল্পে সাজানো ঐতিহ্যবাহী প্রীতিভোজের আয়োজন।</p>
+          </article>
+        </div>
+
+        <div class="mandap-item right">
+          <div class="mandap-node">০২</div>
+          <article class="mandap-card">
+            <span class="mandap-date-pill">৯ ডিসেম্বর ২০৩১ · বিকেল ৫:০০ টা</span>
+            <h3>গায়ে হলুদ</h3>
+            <span class="mandap-en">Gaye Holud</span>
+            <p>কাঁচা হলুদ, গাঁদা ফুলের সুবাস, শঙ্খধ্বনি ও উলুধ্বনিতে রঙিন এক মাঙ্গলিক সন্ধ্যা।</p>
+          </article>
+        </div>
+
+        <div class="mandap-item left">
+          <div class="mandap-node">০৩</div>
+          <article class="mandap-card">
+            <span class="mandap-date-pill">১০ ডিসেম্বর ২০৩১ · সন্ধ্যা ৭:০০ টা</span>
+            <h3>শুভ বিবাহ</h3>
+            <span class="mandap-en">Subho Bibaho · হোটেল ডলফিন, দিঘা</span>
+            <p>সাতপাকে বাঁধা পড়া, শুভদৃষ্টি ও দুটি হৃদয়ের চিরন্তন মিলনের পবিত্র লগ্ন।</p>
+          </article>
+        </div>
+
+        <div class="mandap-item right">
+          <div class="mandap-node">০৪</div>
+          <article class="mandap-card">
+            <span class="mandap-date-pill">১২ ডিসেম্বর ২০৩১ · দুপুর ১২:০০ টা</span>
+            <h3>বৌভাত</h3>
+            <span class="mandap-en">Bou Bhat · হোটেল ডলফিন, দিঘা</span>
+            <p>নববধূ বরণ ও পরিবার-পরিজনদের সঙ্গে আনন্দ ভাগ করে নেওয়ার প্রীতিসম্মেলন।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 08 — আমাদের গল্প | ALIGNED CLOTHESLINE ROPES & BOTTOM POT DECOR -->
+    <section class="chapter story-section cream-section" id="story" data-chapter="08" data-name="আমাদের গল্প">
+      <img class="bottom-decor-pot left deco-multiply" src="invitation/decor%20element.png" alt="" aria-hidden="true">
+      <img class="bottom-decor-pot right deco-multiply" src="invitation/decor%20element.png" alt="" aria-hidden="true">
+
+      <div class="section-heading">
+        <p class="eyebrow">কিছু মুহূর্ত, কিছু স্মৃতি</p>
+        <h2>আমাদের <em>গল্প</em></h2>
+        <div class="ornament-divider">❧ ◈ ❧</div>
+      </div>
+
+      <div class="clothesline-gallery" aria-label="দড়িতে ঝোলানো স্মৃতির ছবি">
+        <div class="clothesline-row">
+          <svg class="rope-svg" viewBox="0 0 960 56" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M35 12 Q480 34 925 12" stroke="#b58338" stroke-width="2.6"></path>
+          </svg>
+
+          <button class="polaroid-card tilt-left" data-gallery="assets/images/gallery-1.jpg" data-date="17th January 2026" data-title="প্রথম দেখা" data-description="শান্তিনিকেতনের সোনাঝুরির ছায়ায় প্রথম দেখা আর চায়ের কাপে জমে ওঠা দীর্ঘ আড্ডা।">
+            <div class="polaroid-photo-wrap">
+              <img src="assets/images/gallery-1.jpg" alt="প্রথম দেখা" onerror="this.src='data:image/svg+xml;utf8,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 360%22&gt;&lt;rect width=%22300%22 height=%22360%22 fill=%22%23e8c584%22/&gt;&lt;circle cx=%22150%22 cy=%22165%22 r=%2254%22 fill=%22%238b181d%22 opacity=%220.16%22/&gt;&lt;text x=%22150%22 y=%22178%22 font-size=%2244%22 text-anchor=%22middle%22 fill=%22%238b181d%22&gt;❀&lt;/text&gt;&lt;/svg&gt;'">
+            </div>
+            <span class="polaroid-title">প্রথম দেখা</span>
+            <span class="polaroid-date">17th January 2026</span>
+          </button>
+
+          <button class="polaroid-card tilt-center" data-gallery="assets/images/gallery-2.jpg" data-date="13th March 2026" data-title="প্রথম ঘুরতে যাওয়া" data-description="ব্যস্ত শহরের কোলাহল ছেড়ে একসঙ্গে প্রথম ভ্রমণ ও অজস্র হাসির মুহূর্ত।">
+            <div class="polaroid-photo-wrap">
+              <img src="assets/images/gallery-2.jpg" alt="প্রথম ঘুরতে যাওয়া" onerror="this.src='data:image/svg+xml;utf8,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 360%22&gt;&lt;rect width=%22300%22 height=%22360%22 fill=%22%23dfba76%22/&gt;&lt;circle cx=%22150%22 cy=%22165%22 r=%2254%22 fill=%22%238b181d%22 opacity=%220.16%22/&gt;&lt;text x=%22150%22 y=%22178%22 font-size=%2244%22 text-anchor=%22middle%22 fill=%22%238b181d%22&gt;✿&lt;/text&gt;&lt;/svg&gt;'">
+            </div>
+            <span class="polaroid-title">প্রথম ঘুরতে যাওয়া</span>
+            <span class="polaroid-date">13th March 2026</span>
+          </button>
+
+          <button class="polaroid-card tilt-right" data-gallery="assets/images/gallery-3.jpg" data-date="From Day 0 to forever ❤️" data-title="প্রথম “ভালোবাসি”" data-description="বৃষ্টিভেজা এক বিকেলে মনের কথা বলে ফেলা আর চিরদিন পাশে থাকার অঙ্গীকার।">
+            <div class="polaroid-photo-wrap">
+              <img src="assets/images/gallery-3.jpg" alt="প্রথম ভালোবাসি" onerror="this.src='data:image/svg+xml;utf8,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 360%22&gt;&lt;rect width=%22300%22 height=%22360%22 fill=%22%23edd096%22/&gt;&lt;circle cx=%22150%22 cy=%22165%22 r=%2254%22 fill=%22%238b181d%22 opacity=%220.16%22/&gt;&lt;text x=%22150%22 y=%22178%22 font-size=%2244%22 text-anchor=%22middle%22 fill=%22%238b181d%22&gt;❧&lt;/text&gt;&lt;/svg&gt;'">
+            </div>
+            <span class="polaroid-title">প্রথম “ভালোবাসি”</span>
+            <span class="polaroid-date">From Day 0 to forever ❤️</span>
+          </button>
+        </div>
+
+        <div class="clothesline-row bottom-row">
+          <svg class="rope-svg" viewBox="0 0 960 56" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M230 12 Q480 28 730 12" stroke="#b58338" stroke-width="2.6"></path>
+          </svg>
+
+          <button class="polaroid-card tilt-bottom" data-gallery="assets/images/gallery-4.png" data-date="অপেক্ষা করুন" data-title="শুভ আশীর্বাদ" data-description="দুই পরিবারের গুরুজনদের সস্নেহ আশীর্বাদ ও নতুন জীবনের পথচলার সূচনা।">
+            <div class="polaroid-photo-wrap">
+              <img src="assets/images/gallery-4.png" alt="শুভ আশীর্বাদ" onerror="this.src='data:image/svg+xml;utf8,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 360%22&gt;&lt;rect width=%22300%22 height=%22360%22 fill=%22%23e6c382%22/&gt;&lt;circle cx=%22150%22 cy=%22165%22 r=%2254%22 fill=%22%238b181d%22 opacity=%220.16%22/&gt;&lt;text x=%22150%22 y=%22178%22 font-size=%2244%22 text-anchor=%22middle%22 fill=%22%238b181d%22&gt;✦&lt;/text&gt;&lt;/svg&gt;'">
+            </div>
+            <span class="polaroid-title">শুভ আশীর্বাদ</span>
+            <span class="polaroid-date">অপেক্ষা করুন</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="স্মৃতির ছবি">
+        <button id="closeLightbox" aria-label="বন্ধ করুন">×</button>
+        <div class="lightbox-content">
+          <img id="lightboxImage" src="" alt="স্মৃতির ছবি">
+          <div class="lightbox-copy">
+            <small id="lightboxDate"></small>
+            <h3 id="lightboxTitle"></h3>
+            <p id="lightboxDescription"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 09 — কোথায় | VENUE + TOP "ganda ful.png" -->
+    <section class="chapter venue-section paper-section" id="venue" data-chapter="09" data-name="কোথায়">
+      <img class="top-garland left deco-multiply" src="invitation/ganda%20ful.png" alt="" aria-hidden="true">
+      <img class="top-garland right deco-multiply" src="invitation/ganda%20ful.png" alt="" aria-hidden="true">
+
+      <div class="section-heading">
+        <p class="eyebrow">আপনাদের অপেক্ষায়</p>
+        <h2>কোথায় <em>দেখা হবে?</em></h2>
+        <div class="ornament-divider">❧ ❀ ❧</div>
+      </div>
+
+      <div class="venue-card">
+        <div class="venue-details">
+          <div class="venue-emblem">⌖</div>
+          <p class="eyebrow">THE WEDDING VENUE</p>
+          <h3>হোটেল ডলফিন (Hotel Dolphin)</h3>
+          <p>দিঘা সংলগ্ন, পূর্ব মেদিনীপুর, পশ্চিমবঙ্গ, ভারত</p>
+          <small>Near Digha, Purba Medinipur, West Bengal</small>
+          <a class="outline-red" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Dolphin+Digha+West+Bengal" target="_blank" rel="noopener">দিকনির্দেশনা নিন ↗</a>
+        </div>
+
+        <div class="map-wrap">
+          <iframe title="হোটেল ডলফিন দিঘা মানচিত্র" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Hotel%20Dolphin%2C%20Digha%2C%20West%20Bengal&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="venue-info-strip">
+        <div class="venue-info-chip">
+          <span class="chip-kicker" id="travelKicker">🚆 যাতায়াত নির্দেশিকা</span>
+          <p id="travelBody">দিঘা রেলওয়ে স্টেশন থেকে মাত্র ১০ মিনিটের পথ। কলকাতা (ধর্মতলা/হাওড়া) ও পূর্ব মেদিনীপুর থেকে সরাসরি বাস পরিষেবা রয়েছে।</p>
+        </div>
+        <div class="venue-info-chip">
+          <span class="chip-kicker" id="dressKicker">👘 পোশাক বিধি</span>
+          <p id="dressBody">গায়ে হলুদ: হলুদ বা বাসন্তী রঙ · শুভ বিবাহ ও বৌভাত: ঐতিহ্যবাহী বাঙালি শাড়ি, পাঞ্জাবি বা উৎসবের পোশাক।</p>
+        </div>
+        <div class="venue-info-chip">
+          <span class="chip-kicker" id="assistKicker">📍 লোকেশন শেয়ার করুন</span>
+          <p id="assistBody">পরিবার ও বন্ধুদের সাথে সহজে বিবাহস্থলের মানচিত্র ও সময়সূচি শেয়ার করুন।</p>
+          <a class="venue-chip-btn" id="shareVenueWa" href="https://wa.me/?text=%E0%A6%B6%E0%A7%81%E0%A6%AD%20%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A3%E0%A6%AF%E0%A6%BC%20%E2%80%94%20%E0%A6%85%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A4%E0%A6%BE%20%E0%A6%93%20%E0%A6%B0%E0%A6%AE%E0%A7%87%E0%A6%B6%0A%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%96%3A%20%E0%A7%A7%E0%A7%A6%20%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0%20%E0%A7%A8%E0%A7%A6%E0%A7%A9%E0%A7%A7%0A%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%3A%20Hotel%20Dolphin%2C%20Digha%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DHotel%2BDolphin%2BDigha%2BWest%2BBengal" target="_blank" rel="noopener">WhatsApp-এ পাঠান ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 10 — উপস্থিতি ও আশীর্বাদ | RSVP & GUEST BLESSINGS WALL -->
+    <section class="chapter rsvp-section cream-section" id="rsvp" data-chapter="10" data-name="উপস্থিতি ও আশীর্বাদ">
+      <img class="bottom-decor-pot left deco-multiply" src="invitation/decor%20element.png" alt="" aria-hidden="true">
+      <img class="bottom-decor-pot right deco-multiply" src="invitation/decor%20element.png" alt="" aria-hidden="true">
+
+      <div class="section-heading">
+        <p class="eyebrow" id="rsvpEyebrow">আপনার মূল্যবান মতামত</p>
+        <h2 id="rsvpTitle">উপস্থিতি ও <em>আশীর্বাদ</em></h2>
+        <div class="ornament-divider">❧ ❀ ❧</div>
+      </div>
+
+      <div class="rsvp-layout">
+        <form class="rsvp-card" id="rsvpForm">
+          <h3 id="rsvpFormHeading">আপনার উপস্থিতি জানান</h3>
+          <div class="rsvp-field">
+            <label for="rsvpName" id="rsvpNameLabel">আপনার নাম</label>
+            <input type="text" id="rsvpName" required maxlength="60" placeholder="যেমন: অনির্বাণ সেন">
+          </div>
+          <div class="rsvp-row-2">
+            <div class="rsvp-field">
+              <label for="rsvpStatus" id="rsvpStatusLabel">যোগদানের বিবরণ</label>
+              <select id="rsvpStatus">
+                <option value="সপরিবারে আসছি">সপরিবারে আসছি</option>
+                <option value="একাই আসছি">একাই আসছি</option>
+                <option value="দূর থেকে আশীর্বাদ">দূর থেকে আশীর্বাদ পাঠাচ্ছি</option>
+              </select>
+            </div>
+            <div class="rsvp-field">
+              <label for="rsvpGuests" id="rsvpGuestsLabel">অতিথি সংখ্যা</label>
+              <select id="rsvpGuests">
+                <option value="1">১ জন</option>
+                <option value="2" selected>২ জন</option>
+                <option value="3">৩ জন</option>
+                <option value="4">৪ জন</option>
+                <option value="5+">৫+ জন</option>
+              </select>
+            </div>
+          </div>
+          <div class="rsvp-field">
+            <label for="rsvpNote" id="rsvpNoteLabel">শুভেচ্ছা ও আশীর্বাদ</label>
+            <textarea id="rsvpNote" rows="3" maxlength="220" required placeholder="নবদম্পতির জন্য আপনার স্নেহের আশীর্বাদ লিখুন..."></textarea>
+          </div>
+          <div class="rsvp-actions">
+            <button type="submit" class="btn-sindoor" id="rsvpSubmitBtn">আশীর্বাদ জমা দিন ❀</button>
+            <button type="button" class="outline-red" id="rsvpWaBtn">WhatsApp-এ পাঠান ↗</button>
+          </div>
+          <p class="rsvp-status-msg" id="rsvpStatusMsg" aria-live="polite"></p>
+        </form>
+
+        <div class="blessings-card">
+          <h3 id="blessingsHeading">অতিথিদের আশীর্বাদ ❀</h3>
+          <div class="blessings-list" id="blessingsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 11 — আসবেন কিন্তু! | "lamp.png" + "gatchara.png" + "mandala 2.png" -->
+    <section class="chapter closing-section red-section" id="closing" data-chapter="11" data-name="আসবেন কিন্তু">
+      <img class="closing-bg-mandala" src="invitation/mandala%202.png" alt="" aria-hidden="true">
+      <img class="hanging-lamp left deco-screen" src="invitation/lamp.png" alt="" aria-hidden="true">
+      <img class="hanging-lamp right deco-screen" src="invitation/lamp.png" alt="" aria-hidden="true">
+
+      <div class="closing-content">
+        <p class="eyebrow light">একটি আন্তরিক অনুরোধ</p>
+        <h2>আসবেন <em>কিন্তু!</em></h2>
+        <div class="ornament-divider light">❧ ✦ ❧</div>
+        <p class="closing-message">আমাদের এই বিশেষ দিনে আপনাদের সস্নেহ উপস্থিতি ছাড়া আনন্দের আয়োজন অসম্পূর্ণ থেকে যাবে। তাই পরিবারের সকলকে নিয়ে অবশ্যই আসবেন।</p>
+        <div class="closing-names">
+          <span>অঙ্কিতা</span>
+          <b>&amp;</b>
+          <span>রমেশ</span>
+        </div>
+        <img class="closing-gatchara" src="invitation/gatchara.png" alt="শুভ গাঁটছড়া">
+        <p class="closing-date">১০ ডিসেম্বর ২০৩১ · ২৩ অগ্রহায়ণ ১৪৩৮</p>
+        <p class="thankyou">আপনাদের ভালোবাসা ও আশীর্বাদেই পূর্ণতা পাক আমাদের নতুন পথচলা।</p>
+        <div class="closing-actions">
+          <button class="restart-button" id="restartBtn">↶ শুরু থেকে আবার দেখুন</button>
+          <button class="outline-gold" id="shareInviteBtn">নিমন্ত্রণ শেয়ার করুন ↗</button>
+        </div>
+        <div class="guest-link-box">
+          <input type="text" id="guestLinkInput" placeholder="অতিথির নাম লিখুন (যেমন: কাকু ও কাকিমা)" aria-label="অতিথির নাম">
+          <button type="button" class="outline-gold" id="copyGuestLinkBtn">নামসহ লিঙ্ক কপি করুন</button>
+          <span class="guest-link-feedback" id="guestLinkFeedback" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>শুভ পরিণয় · অঙ্কিতা ও রমেশ</span>
+      <span>রাউত ও দাস পরিবার</span>
+    </footer>
+  </main>
+
+  <audio id="bgMusic" src="assets/audio/elo-elo.mp3" loop preload="auto"></audio>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const entry = document.getElementById('entry');
+      const enterBtn = document.getElementById('enterSite');
+      const site = document.getElementById('site');
+      const chapters = Array.from(document.querySelectorAll('.chapter'));
+      const dotsContainer = document.getElementById('chapterDots');
+      const progressBar = document.getElementById('progressBar');
+      const koneVideo = document.getElementById('koneVideo');
+      const borVideo = document.getElementById('borVideo');
+
+      /* 0. URL ?guest= Personalization & Preload Warm-up */
+      const urlParams = new URLSearchParams(window.location.search);
+      const guestName = (urlParams.get('guest') || '').trim().slice(0, 60);
+      const entryTopline = document.getElementById('entryTopline');
+      const letterGuestGreeting = document.getElementById('letterGuestGreeting');
+      let currentLang = 'bn';
+
+      const applyGuestGreeting = () => {
+        if (guestName) {
+          entryTopline.textContent = currentLang === 'bn'
+            ? `✦ প্রিয় ${guestName}, সাদর নিমন্ত্রণ ✦`
+            : `✦ Dear ${guestName}, You're Invited ✦`;
+          letterGuestGreeting.textContent = currentLang === 'bn'
+            ? `শ্রদ্ধেয় / প্রিয় ${guestName}, সাদর নমস্কার ও ভালোবাসা জানাই—`
+            : `Dear ${guestName}, with warm regards and affection—`;
+          letterGuestGreeting.classList.add('is-active');
+        } else {
+          entryTopline.textContent = currentLang === 'bn'
+            ? '✦ সাদর নিমন্ত্রণ ✦'
+            : '✦ Cordially Invited ✦';
+          letterGuestGreeting.classList.remove('is-active');
+        }
+      };
+      applyGuestGreeting();
+
+      /* Preload key visual assets smoothly behind the entry overlay */
+      ['invitation/window.png', 'invitation/ganda%20ful.png', 'invitation/decor%20element.png', 'invitation/gatchara.png'].forEach((src) => {
+        const img = new Image();
+        img.src = src;
+      });
+      if (koneVideo) koneVideo.load();
+      if (borVideo) borVideo.load();
+
+      /* 1. Build Subtle Side Chapter Indicators */
+      const chapterNames = {
+        welcome: { bn: 'শুভ পরিণয়', en: 'Welcome' },
+        bride: { bn: 'কনে', en: 'Bride' },
+        groom: { bn: 'বর', en: 'Groom' },
+        families: { bn: 'দুই পরিবার', en: 'Families' },
+        date: { bn: 'শুভ দিন', en: 'The Date' },
+        invitation: { bn: 'নিমন্ত্রণপত্র', en: 'Invitation' },
+        events: { bn: 'অনুষ্ঠানসূচি', en: 'Events' },
+        story: { bn: 'আমাদের গল্প', en: 'Our Story' },
+        venue: { bn: 'কোথায়', en: 'Venue' },
+        rsvp: { bn: 'উপস্থিতি ও আশীর্বাদ', en: 'RSVP & Wishes' },
+        closing: { bn: 'আসবেন কিন্তু', en: 'Closing' }
+      };
+
+      chapters.forEach((chapter, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        const label = chapterNames[chapter.id]?.bn || chapter.dataset.name;
+        dot.setAttribute('aria-label', `${label} অধ্যায়ে যান`);
+        dot.setAttribute('data-label', label);
+        dot.title = label;
+        if (idx === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => {
+          chapter.scrollIntoView({ behavior: 'smooth' });
+        });
+        dotsContainer.appendChild(dot);
+      });
+      const dots = Array.from(dotsContainer.querySelectorAll('button'));
+
+      /* 1b. Ambient Golden Sparkles + Celebratory Marigold Petal Burst */
+      const canvas = document.getElementById('petalCanvas');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let triggerBurst = () => {};
+
+      if (canvas && !prefersReducedMotion) {
+        const ctx = canvas.getContext('2d');
+        let width = 0;
+        let height = 0;
+        const particles = [];
+        const bursts = [];
+
+        const resizeCanvas = () => {
+          width = canvas.width = window.innerWidth;
+          height = canvas.height = window.innerHeight;
+        };
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas, { passive: true });
+
+        const palette = [
+          'rgba(244, 220, 160, 0.52)',
+          'rgba(229, 161, 34, 0.44)',
+          'rgba(255, 241, 201, 0.45)',
+          'rgba(166, 28, 36, 0.22)'
+        ];
+        const count = Math.min(34, Math.max(16, Math.floor(window.innerWidth / 48)));
+        for (let i = 0; i < count; i++) {
+          particles.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            r: 1.4 + Math.random() * 2.8,
+            vy: -(0.18 + Math.random() * 0.42),
+            vx: (Math.random() - 0.5) * 0.25,
+            phase: Math.random() * Math.PI * 2,
+            color: palette[i % palette.length]
+          });
+        }
+
+        const burstColors = ['#e5a122', '#f4dca0', '#a61c24', '#fff1c9', '#d97706'];
+        triggerBurst = (originX = width / 2, originY = height / 2) => {
+          for (let i = 0; i < 55; i++) {
+            const angle = Math.random() * Math.PI * 2;
+            const speed = 2.4 + Math.random() * 6.5;
+            bursts.push({
+              x: originX,
+              y: originY,
+              vx: Math.cos(angle) * speed,
+              vy: Math.sin(angle) * speed - 2.4,
+              w: 5 + Math.random() * 6,
+              h: 3 + Math.random() * 4,
+              rot: Math.random() * Math.PI * 2,
+              vRot: (Math.random() - 0.5) * 0.22,
+              life: 1,
+              color: burstColors[i % burstColors.length]
+            });
+          }
+        };
+
+        const renderParticles = () => {
+          ctx.clearRect(0, 0, width, height);
+          for (const p of particles) {
+            p.phase += 0.015;
+            p.x += p.vx + Math.sin(p.phase) * 0.16;
+            p.y += p.vy;
+            if (p.y < -12) {
+              p.y = height + 12;
+              p.x = Math.random() * width;
+            }
+            if (p.x < -12) p.x = width + 12;
+            if (p.x > width + 12) p.x = -12;
+
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = p.color;
+            ctx.fill();
+          }
+
+          for (let i = bursts.length - 1; i >= 0; i--) {
+            const b = bursts[i];
+            b.x += b.vx;
+            b.y += b.vy;
+            b.vy += 0.12;
+            b.vx *= 0.985;
+            b.rot += b.vRot;
+            b.life -= 0.014;
+            if (b.life <= 0) {
+              bursts.splice(i, 1);
+              continue;
+            }
+            ctx.save();
+            ctx.globalAlpha = Math.max(0, b.life);
+            ctx.translate(b.x, b.y);
+            ctx.rotate(b.rot);
+            ctx.fillStyle = b.color;
+            ctx.beginPath();
+            ctx.ellipse(0, 0, b.w / 2, b.h / 2, 0, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          }
+
+          requestAnimationFrame(renderParticles);
+        };
+        requestAnimationFrame(renderParticles);
+      }
+
+      /* 1c. Local MP3 Background Song ("Elo Elo" — assets/audio/elo-elo.mp3) */
+      const bgMusic = document.getElementById('bgMusic');
+      const musicToggle = document.getElementById('musicToggle');
+      const musicLabel = document.getElementById('musicLabel');
+      let isPlayingMusic = false;
+      let fadeInterval = null;
+
+      const updateMusicButtonUI = () => {
+        musicToggle.classList.toggle('is-playing', isPlayingMusic);
+        if (currentLang === 'bn') {
+          musicLabel.textContent = isPlayingMusic ? 'এলো এলো চলছে' : 'এলো এলো শুনুন';
+        } else {
+          musicLabel.textContent = isPlayingMusic ? 'Playing: Elo Elo' : 'Play: Elo Elo';
+        }
+      };
+
+      const startEloEloSong = () => {
+        if (!bgMusic) return;
+        clearInterval(fadeInterval);
+        bgMusic.volume = 0.05;
+        bgMusic.play().then(() => {
+          isPlayingMusic = true;
+          updateMusicButtonUI();
+          fadeInterval = setInterval(() => {
+            if (bgMusic.volume < 0.78) {
+              bgMusic.volume = Math.min(0.8, bgMusic.volume + 0.08);
+            } else {
+              bgMusic.volume = 0.8;
+              clearInterval(fadeInterval);
+            }
+          }, 90);
+        }).catch(() => {
+          isPlayingMusic = false;
+          updateMusicButtonUI();
+        });
+      };
+
+      const pauseEloEloSong = () => {
+        if (!bgMusic) return;
+        clearInterval(fadeInterval);
+        bgMusic.pause();
+        isPlayingMusic = false;
+        updateMusicButtonUI();
+      };
+
+      if (bgMusic) {
+        bgMusic.addEventListener('play', () => {
+          isPlayingMusic = true;
+          updateMusicButtonUI();
+        });
+        bgMusic.addEventListener('pause', () => {
+          isPlayingMusic = false;
+          updateMusicButtonUI();
+        });
+      }
+
+      musicToggle.addEventListener('click', () => {
+        if (isPlayingMusic) pauseEloEloSong();
+        else startEloEloSong();
+      });
+
+      /* 2. Entry Card Cinematic Transition & Video Warm-up */
+      const openInvitationExperience = () => {
+        entry.classList.add('is-entering');
+        document.body.classList.remove('locked');
+        site.classList.add('is-visible');
+        site.setAttribute('aria-hidden', 'false');
+
+        triggerBurst(window.innerWidth / 2, window.innerHeight / 2);
+        startEloEloSong();
+
+        if (koneVideo) koneVideo.play().catch(() => {});
+        if (borVideo) borVideo.play().catch(() => {});
+
+        if (window.gsap) {
+          gsap.to('.welcome-names .stagger-name', {
+            opacity: 1,
+            y: 0,
+            duration: 1.05,
+            stagger: 0.25,
+            ease: 'power3.out',
+            delay: 0.25
+          });
+          gsap.to('.welcome-names em', {
+            opacity: 1,
+            scale: 1,
+            duration: 0.85,
+            ease: 'back.out(1.7)',
+            delay: 0.4
+          });
+        } else {
+          document.querySelectorAll('.welcome-names .stagger-name, .welcome-names em').forEach(el => {
+            el.style.opacity = '1';
+            el.style.transform = 'none';
+          });
+        }
+
+        if (window.ScrollTrigger) {
+          setTimeout(() => ScrollTrigger.refresh(), 300);
+        }
+      };
+
+      enterBtn.addEventListener('click', openInvitationExperience);
+
+      /* 3. Scroll Progress & Active Chapter Tracking */
+      const updateScrollState = () => {
+        const scrollTop = window.scrollY;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = maxScroll > 0 ? Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100)) : 0;
+        progressBar.style.width = `${pct}%`;
+
+        let currentIdx = 0;
+        chapters.forEach((sec, idx) => {
+          const rect = sec.getBoundingClientRect();
+          if (rect.top <= window.innerHeight * 0.48) {
+            currentIdx = idx;
+          }
+        });
+        dots.forEach((d, idx) => d.classList.toggle('active', idx === currentIdx));
+      };
+
+      window.addEventListener('scroll', updateScrollState, { passive: true });
+
+      /* 4. Replay video from beginning on click/tap */
+      const bindReplay = (stageId, videoEl) => {
+        const stage = document.getElementById(stageId);
+        if (!stage || !videoEl) return;
+        stage.addEventListener('click', () => {
+          videoEl.currentTime = 0;
+          videoEl.play().catch(() => {});
+        });
+      };
+      bindReplay('brideStage', koneVideo);
+      bindReplay('groomStage', borVideo);
+
+      /* 5. GSAP ScrollTrigger Choreography & Parallax Depth */
+      if (window.gsap && window.ScrollTrigger) {
+        gsap.registerPlugin(ScrollTrigger);
+
+        ScrollTrigger.create({
+          trigger: '#bride',
+          start: 'top 70%',
+          onEnter: () => {
+            if (koneVideo) {
+              koneVideo.currentTime = 0;
+              koneVideo.play().catch(() => {});
+            }
+          }
+        });
+
+        ScrollTrigger.create({
+          trigger: '#groom',
+          start: 'top 70%',
+          onEnter: () => {
+            if (borVideo) {
+              borVideo.currentTime = 0;
+              borVideo.play().catch(() => {});
+            }
+          }
+        });
+
+        chapters.slice(1).forEach((sec) => {
+          gsap.from(sec.querySelectorAll('.section-heading, .portrait-copy, .family-side, .mandap-item, .polaroid-card, .venue-card, .venue-info-strip, .rsvp-layout, .closing-content'), {
+            scrollTrigger: {
+              trigger: sec,
+              start: 'top 76%',
+              once: true
+            },
+            y: 26,
+            opacity: 0,
+            duration: 0.85,
+            stagger: 0.12,
+            ease: 'power2.out'
+          });
+        });
+
+        if (!prefersReducedMotion) {
+          gsap.utils.toArray('.hanging-lamp, .top-garland').forEach((el) => {
+            gsap.to(el, {
+              y: 28,
+              ease: 'none',
+              scrollTrigger: {
+                trigger: el.closest('.chapter'),
+                start: 'top bottom',
+                end: 'bottom top',
+                scrub: 1.2
+              }
+            });
+          });
+          gsap.utils.toArray('.kola-gach-deco').forEach((el) => {
+            gsap.to(el, {
+              y: -24,
+              ease: 'none',
+              scrollTrigger: {
+                trigger: el.closest('.chapter'),
+                start: 'top bottom',
+                end: 'bottom top',
+                scrub: 1.2
+              }
+            });
+          });
+        }
+      }
+
+      /* 6. Page 06 Reliable Envelope Open / Close Interaction + Burst */
+      const envelopeBox = document.getElementById('envelopeBox');
+      const letterCard = document.getElementById('letterCard');
+      const closeLetterBtn = document.getElementById('closeLetter');
+      const letterHint = document.getElementById('letterHint');
+
+      const openInvitationCard = () => {
+        const rect = envelopeBox.getBoundingClientRect();
+        triggerBurst(rect.left + rect.width / 2, rect.top + rect.height / 2);
+        envelopeBox.classList.add('is-opening');
+        setTimeout(() => {
+          envelopeBox.classList.add('is-hidden');
+          letterCard.classList.add('is-visible');
+          letterHint.textContent = currentLang === 'bn'
+            ? 'নিমন্ত্রণপত্র খোলা হয়েছে ❀'
+            : 'Invitation opened ❀';
+        }, 380);
+      };
+
+      const closeInvitationCard = () => {
+        letterCard.classList.remove('is-visible');
+        envelopeBox.classList.remove('is-hidden');
+        requestAnimationFrame(() => {
+          envelopeBox.classList.remove('is-opening');
+        });
+        letterHint.textContent = currentLang === 'bn'
+          ? 'খামে স্পর্শ করে নিমন্ত্রণপত্র খুলুন'
+          : 'Tap the envelope to open the invitation';
+      };
+
+      envelopeBox.addEventListener('click', openInvitationCard);
+      envelopeBox.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openInvitationCard();
+        }
+      });
+      closeLetterBtn.addEventListener('click', closeInvitationCard);
+
+      /* 7. Live Countdown (10 Dec 2031, 7:00 PM IST) with Milestone State */
+      const toBnDigits = (num) => String(num).padStart(2, '0').replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
+      const targetDate = new Date('2031-12-10T19:00:00+05:30').getTime();
+      const countdownHeading = document.getElementById('countdownHeading');
+
+      const tickCountdown = () => {
+        const rawDiff = targetDate - Date.now();
+        const diff = Math.max(0, rawDiff);
+        const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const m = Math.floor((diff / (1000 * 60)) % 60);
+        const s = Math.floor((diff / 1000) % 60);
+
+        const formatNum = (n) => currentLang === 'bn' ? toBnDigits(n) : String(n).padStart(2, '0');
+        document.getElementById('days').textContent = formatNum(d);
+        document.getElementById('hours').textContent = formatNum(h);
+        document.getElementById('minutes').textContent = formatNum(m);
+        document.getElementById('seconds').textContent = formatNum(s);
+
+        if (rawDiff <= 0) {
+          countdownHeading.textContent = currentLang === 'bn'
+            ? 'আজই সেই শুভ দিন! ❀'
+            : 'The auspicious day has arrived! ❀';
+        } else {
+          countdownHeading.textContent = currentLang === 'bn'
+            ? 'আর মাত্র...'
+            : 'Counting down...';
+        }
+      };
+      tickCountdown();
+      setInterval(tickCountdown, 1000);
+
+      document.getElementById('calendarBtn').addEventListener('click', () => {
+        const ics = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Subho Porinoy//Ankita & Ramesh//BN',
+          'BEGIN:VEVENT',
+          'DTSTART:20311210T133000Z',
+          'DTEND:20311210T180000Z',
+          'SUMMARY:শুভ বিবাহ — অঙ্কিতা ও রমেশ',
+          'LOCATION:Hotel Dolphin, Near Digha, Purba Medinipur, West Bengal',
+          'DESCRIPTION:অঙ্কিতা রাউত ও রমেশ দাসের শুভ পরিণয়।',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download = 'Ankita-Ramesh-Subho-Bibaho.ics';
+        link.click();
+      });
+
+      /* 8. Page 08 Clothesline Polaroid Lightbox Reveal */
+      const lightbox = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightboxImage');
+      const lbDate = document.getElementById('lightboxDate');
+      const lbTitle = document.getElementById('lightboxTitle');
+      const lbDesc = document.getElementById('lightboxDescription');
+
+      document.querySelectorAll('.polaroid-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const imgEl = card.querySelector('img');
+          lbImg.src = imgEl ? imgEl.src : card.dataset.gallery;
+          lbDate.textContent = card.dataset.date || '';
+          lbTitle.textContent = currentLang === 'en' && card.dataset.titleEn
+            ? card.dataset.titleEn
+            : (card.dataset.title || '');
+          lbDesc.textContent = currentLang === 'en' && card.dataset.descriptionEn
+            ? card.dataset.descriptionEn
+            : (card.dataset.description || '');
+          lightbox.classList.add('open');
+        });
+      });
+
+      const closeModal = () => lightbox.classList.remove('open');
+      document.getElementById('closeLightbox').addEventListener('click', closeModal);
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeModal();
+      });
+
+      /* 9. Page 10 RSVP & Guest Blessings Wall (localStorage + WhatsApp) */
+      const BLESSINGS_KEY = 'subho_porinoy_blessings_v1';
+      const defaultBlessings = [
+        {
+          name: 'রাউত ও দাস পরিবারের গুরুজনবৃন্দ',
+          status: 'সপরিবারে আসছি',
+          note: 'অঙ্কিতা ও রমেশের নতুন জীবনের পথচলা আনন্দ, ভালোবাসা ও শান্তিতে ভরে উঠুক।'
+        },
+        {
+          name: 'প্রিয় বন্ধুমহল',
+          status: 'সপরিবারে আসছি',
+          note: 'দিঘার সমুদ্রতীরে তোমাদের শুভ বিবাহের দিনটার জন্য অধীর আগ্রহে অপেক্ষা করছি!'
+        }
+      ];
+
+      const blessingsList = document.getElementById('blessingsList');
+      const loadBlessings = () => {
+        try {
+          const saved = JSON.parse(localStorage.getItem(BLESSINGS_KEY) || 'null');
+          if (Array.isArray(saved) && saved.length) return saved;
+        } catch (_) {}
+        return defaultBlessings;
+      };
+
+      const renderBlessings = () => {
+        const items = loadBlessings();
+        blessingsList.innerHTML = '';
+        items.forEach((item) => {
+          const div = document.createElement('div');
+          div.className = 'blessing-item';
+          const head = document.createElement('div');
+          head.className = 'blessing-head';
+          const strong = document.createElement('strong');
+          strong.textContent = item.name;
+          const tag = document.createElement('span');
+          tag.className = 'blessing-tag';
+          tag.textContent = item.status;
+          head.appendChild(strong);
+          head.appendChild(tag);
+          const p = document.createElement('p');
+          p.textContent = item.note;
+          div.appendChild(head);
+          div.appendChild(p);
+          blessingsList.appendChild(div);
+        });
+      };
+      renderBlessings();
+
+      const rsvpForm = document.getElementById('rsvpForm');
+      const rsvpNameInput = document.getElementById('rsvpName');
+      const rsvpStatusSelect = document.getElementById('rsvpStatus');
+      const rsvpGuestsSelect = document.getElementById('rsvpGuests');
+      const rsvpNoteInput = document.getElementById('rsvpNote');
+      const rsvpStatusMsg = document.getElementById('rsvpStatusMsg');
+      if (guestName && rsvpNameInput) rsvpNameInput.value = guestName;
+
+      rsvpForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = rsvpNameInput.value.trim();
+        const status = rsvpStatusSelect.value;
+        const note = rsvpNoteInput.value.trim();
+        if (!name || !note) return;
+
+        const items = loadBlessings();
+        items.unshift({ name, status, note });
+        try {
+          localStorage.setItem(BLESSINGS_KEY, JSON.stringify(items.slice(0, 20)));
+        } catch (_) {}
+        renderBlessings();
+
+        const btnRect = document.getElementById('rsvpSubmitBtn').getBoundingClientRect();
+        triggerBurst(btnRect.left + btnRect.width / 2, btnRect.top + btnRect.height / 2);
+
+        rsvpStatusMsg.textContent = currentLang === 'bn'
+          ? 'আপনার আশীর্বাদ ও উপস্থিতির তথ্য সাদরে গৃহীত হয়েছে ❀'
+          : 'Your RSVP and blessings have been lovingly received ❀';
+        rsvpNoteInput.value = '';
+      });
+
+      document.getElementById('rsvpWaBtn').addEventListener('click', () => {
+        const name = rsvpNameInput.value.trim() || (currentLang === 'bn' ? 'একজন শুভাকাঙ্ক্ষী' : 'A well-wisher');
+        const status = rsvpStatusSelect.value;
+        const guests = rsvpGuestsSelect.value;
+        const note = rsvpNoteInput.value.trim() || (currentLang === 'bn' ? 'অঙ্কিতা ও রমেশের জন্য রইল অশেষ শুভকামনা!' : 'Warmest wishes for Ankita & Ramesh!');
+        const text = `শুভ পরিণয় — অঙ্কিতা ও রমেশ\nনাম: ${name}\nউপস্থিতি: ${status} (${guests})\nআশীর্বাদ: ${note}`;
+        window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      });
+
+      /* 10. Closing Share, Personalized Guest Link Builder & Restart */
+      document.getElementById('restartBtn').addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      document.getElementById('shareInviteBtn').addEventListener('click', async () => {
+        const shareUrl = window.location.href;
+        const shareData = {
+          title: 'শুভ পরিণয় — অঙ্কিতা ও রমেশ',
+          text: 'অঙ্কিতা রাউত ও রমেশ দাসের শুভ পরিণয়ে সাদর আমন্ত্রণ — ১০ ডিসেম্বর ২০৩১, হোটেল ডলফিন, দিঘা।',
+          url: shareUrl
+        };
+        if (navigator.share) {
+          try { await navigator.share(shareData); return; } catch (_) {}
+        }
+        window.open(`https://wa.me/?text=${encodeURIComponent(`${shareData.text}\n${shareUrl}`)}`, '_blank', 'noopener');
+      });
+
+      const guestLinkInput = document.getElementById('guestLinkInput');
+      const guestLinkFeedback = document.getElementById('guestLinkFeedback');
+      document.getElementById('copyGuestLinkBtn').addEventListener('click', async () => {
+        const gName = guestLinkInput.value.trim();
+        const url = new URL(window.location.href);
+        if (gName) url.searchParams.set('guest', gName);
+        else url.searchParams.delete('guest');
+        try {
+          await navigator.clipboard.writeText(url.toString());
+          guestLinkFeedback.textContent = currentLang === 'bn'
+            ? `কপি হয়েছে: ${url.toString()}`
+            : `Copied: ${url.toString()}`;
+        } catch (_) {
+          guestLinkFeedback.textContent = url.toString();
+        }
+      });
+
+      /* 11. Bilingual Toggle (বাংলা / EN) */
+      const langToggle = document.getElementById('langToggle');
+      const langLabel = document.getElementById('langLabel');
+
+      const setText = (selector, text) => {
+        const el = document.querySelector(selector);
+        if (el) el.textContent = text;
+      };
+      const setHtml = (selector, html) => {
+        const el = document.querySelector(selector);
+        if (el) el.innerHTML = html;
+      };
+
+      const applyLanguage = (lang) => {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        langLabel.textContent = lang === 'bn' ? 'EN' : 'বাংলা';
+        applyGuestGreeting();
+        updateMusicButtonUI();
+        tickCountdown();
+
+        // Update side dots tooltip labels
+        chapters.forEach((ch, idx) => {
+          const label = chapterNames[ch.id]?.[lang] || ch.dataset.name;
+          if (dots[idx]) {
+            dots[idx].setAttribute('data-label', label);
+            dots[idx].title = label;
+          }
+        });
+
+        const isEn = lang === 'en';
+        setText('.welcome-title-bn', isEn ? '॥ SHUBHO PORINOY ॥' : '॥ শুভ পরিণয় ॥');
+        setText('#welcome .stagger-name:first-of-type', isEn ? 'Ankita' : 'অঙ্কিতা');
+        setText('#welcome .stagger-name:last-of-type', isEn ? 'Ramesh' : 'রমেশ');
+        setText('.welcome-line', isEn
+          ? 'Two hearts, two families — beginning a lifelong journey together with love and blessings'
+          : 'দুটি হৃদয়, দুটি পরিবার — ভালোবাসা ও আশীর্বাদে শুরু হচ্ছে এক নতুন পথচলা');
+        setText('.welcome-bottom span', isEn ? 'SCROLL DOWN' : 'নিচে স্ক্রল করুন');
+
+        setText('#bride .sub-role', isEn ? 'Our Beloved Daughter' : 'আমাদের আদরের মেয়ে');
+        setText('#bride h2', isEn ? 'Ankita Rout' : 'অঙ্কিতা রাউত');
+        setText('#bride .body-copy', isEn
+          ? 'Stepping into a new chapter of life carrying everyone’s love and blessings.'
+          : 'নতুন জীবনের আঙিনায় পা রাখতে চলেছে সকলের আশীর্বাদ সঙ্গে নিয়ে।');
+        setText('#bride .portrait-tap-hint', isEn ? 'Tap portrait to replay ↺' : 'ভিডিও পুনরায় দেখতে ট্যাপ করুন ↺');
+
+        setText('#groom .sub-role', isEn ? 'Our Dear Son' : 'আমাদের স্নেহের ছেলে');
+        setText('#groom h2', isEn ? 'Ramesh Das' : 'রমেশ দাস');
+        setText('#groom .body-copy', isEn
+          ? 'Ready to begin life’s most beautiful journey together from today.'
+          : 'আজ নতুন অধ্যায়ের শুরুতে প্রস্তুত জীবনের সবচেয়ে সুন্দর যাত্রার জন্য।');
+        setText('#groom .portrait-tap-hint', isEn ? 'Tap portrait to replay ↺' : 'ভিডিও পুনরায় দেখতে ট্যাপ করুন ↺');
+
+        setText('#families .eyebrow', isEn ? 'Two Families United by Love' : 'দুটি বাড়ির গল্প আজ এক সুতোয়');
+        setText('#families .family-side.left .side-tag', isEn ? 'Bride’s Family' : 'কনে পক্ষ');
+        setText('#families .family-side.left h3', isEn ? 'Rout Family' : 'রাউত পরিবার');
+        setText('#families .family-side.left .parent-entry:nth-of-type(1) span', isEn ? 'Father' : 'বাবা');
+        setText('#families .family-side.left .parent-entry:nth-of-type(1) strong', isEn ? 'Chinmoy Rout' : 'চিন্ময় রাউত');
+        setText('#families .family-side.left .parent-entry:nth-of-type(2) span', isEn ? 'Mother' : 'মা');
+        setText('#families .family-side.left .parent-entry:nth-of-type(2) strong', isEn ? 'Ranushree Rout' : 'রাণুশ্রী রাউত');
+        setText('#families .family-side.left .family-residence', isEn ? 'Deriachawk, Bhogpur, Purba Medinipur, West Bengal' : 'দেরিয়াচক, ভোগপুর, পূর্ব মেদিনীপুর, পশ্চিমবঙ্গ');
+
+        setText('#families .family-side.right .side-tag', isEn ? 'Groom’s Family' : 'বর পক্ষ');
+        setText('#families .family-side.right h3', isEn ? 'Das Family' : 'দাস পরিবার');
+        setText('#families .family-side.right .parent-entry:nth-of-type(1) span', isEn ? 'Father' : 'বাবা');
+        setText('#families .family-side.right .parent-entry:nth-of-type(1) strong', isEn ? 'Gurupada Das' : 'গুরুপদ দাস');
+        setText('#families .family-side.right .parent-entry:nth-of-type(2) span', isEn ? 'Mother' : 'মা');
+        setText('#families .family-side.right .parent-entry:nth-of-type(2) strong', isEn ? 'Ruma Rani Das' : 'রুমা রানী দাস');
+        setText('#families .family-side.right .family-residence', isEn ? 'Kultha, Khejuri, Purba Medinipur, West Bengal' : 'কুলথা, খেজুরি, পূর্ব মেদিনীপুর, পশ্চিমবঙ্গ');
+
+        setText('#date .section-heading .eyebrow', isEn ? 'Awaiting the Auspicious Moment' : 'সেই শুভ মুহূর্তের অপেক্ষায়');
+        setText('#date .section-heading h2', isEn ? 'The Auspicious Day' : 'শুভ দিন');
+        setText('#date .calendar-day', isEn ? '10' : '১০');
+        setText('#date .calendar-bengali', isEn ? '23 Agrahayan 1438' : '২৩ অগ্রহায়ণ ১৪৩৮');
+        setText('#date .countdown-panel .eyebrow', isEn ? 'Counting Every Moment' : 'অপেক্ষার প্রহর গুনছি');
+        setText('#countdown small', isEn ? 'Days' : 'দিন');
+        const cdSmalls = document.querySelectorAll('#countdown small');
+        if (cdSmalls.length === 4) {
+          cdSmalls[0].textContent = isEn ? 'Days' : 'দিন';
+          cdSmalls[1].textContent = isEn ? 'Hours' : 'ঘণ্টা';
+          cdSmalls[2].textContent = isEn ? 'Minutes' : 'মিনিট';
+          cdSmalls[3].textContent = isEn ? 'Seconds' : 'সেকেন্ড';
+        }
+        setText('#calendarBtn', isEn ? 'Add to Calendar ↗' : 'ক্যালেন্ডারে যোগ করুন ↗');
+
+        setText('#invitation .section-heading h2', isEn ? 'Wedding Invitation' : 'নিমন্ত্রণপত্র');
+        setText('.envelope-front-label span', isEn ? '॥ CORDIAL INVITE ॥' : '॥ সাদর আমন্ত্রণ ॥');
+        setText('.envelope-front-label strong', isEn ? 'Shubho Porinoy' : 'শুভ পরিণয়');
+        setText('.wax-seal small', isEn ? 'OPEN' : 'খুলুন');
+        setText('.envelope-bottom-couple', isEn ? 'Ankita & Ramesh' : 'অঙ্কিতা & রমেশ');
+        setText('.letter-border h3', isEn ? 'Cordial Wedding Invitation' : 'শুভ বিবাহের সাদর আমন্ত্রণ');
+        setHtml('.invite-body', isEn
+          ? 'With divine grace and on behalf of the Rout &amp; Das families, we warmly invite you and your family to celebrate the sacred wedding of <strong>Ankita</strong> &amp; <strong>Ramesh</strong>. Your gracious presence and blessings will make this occasion truly memorable.'
+          : 'পরম করুণাময়ের অশেষ আশীর্বাদে রাউত ও দাস পরিবারের পক্ষ থেকে আমাদের প্রিয় <strong>অঙ্কিতা</strong> ও <strong>রমেশ</strong>-এর শুভ পরিণয় উপলক্ষে আপনাকে ও আপনার পরিবারকে সাদর আমন্ত্রণ জানাই। আপনাদের সস্নেহ উপস্থিতি ও আশীর্বাদ এই শুভ অনুষ্ঠানকে আরও মহিমান্বিত করে তুলবে।');
+        setText('.letter-couple-badge span:first-child', isEn ? 'Ankita' : 'অঙ্কিতা');
+        setText('.letter-couple-badge span:last-child', isEn ? 'Ramesh' : 'রমেশ');
+        setText('.letter-footer-meta strong', isEn
+          ? '10 December 2031 · 23 Agrahayan 1438 (Sunday, 7:00 PM)'
+          : '১০ ডিসেম্বর ২০৩১ · ২৩ অগ্রহায়ণ ১৪৩৮ (রবিবার, সন্ধ্যা ৭:০০ টা)');
+        setText('.letter-footer-meta span', isEn
+          ? 'Hotel Dolphin · Near Digha, Purba Medinipur'
+          : 'হোটেল ডলফিন · দিঘা সংলগ্ন, পূর্ব মেদিনীপুর');
+        setText('#closeLetter', isEn ? 'Fold Envelope Again ↺' : 'খামটি আবার বন্ধ করুন ↺');
+        letterHint.textContent = letterCard.classList.contains('is-visible')
+          ? (isEn ? 'Invitation opened ❀' : 'নিমন্ত্রণপত্র খোলা হয়েছে ❀')
+          : (isEn ? 'Tap the envelope to open the invitation' : 'খামে স্পর্শ করে নিমন্ত্রণপত্র খুলুন');
+
+        setText('#events .eyebrow', isEn ? 'Days of Celebration' : 'আনন্দের দিনগুলি');
+        setHtml('#events h2', isEn ? 'Wedding <em>Schedule</em>' : 'অনুষ্ঠান <em>সূচি</em>');
+        const eventPills = document.querySelectorAll('.mandap-date-pill');
+        const eventDescs = document.querySelectorAll('.mandap-card p');
+        if (eventPills.length === 4 && eventDescs.length === 4) {
+          eventPills[0].textContent = isEn ? '7 Dec 2031 · 1:00 PM' : '৭ ডিসেম্বর ২০৩১ · দুপুর ১:০০ টা';
+          eventPills[1].textContent = isEn ? '9 Dec 2031 · 5:00 PM' : '৯ ডিসেম্বর ২০৩১ · বিকেল ৫:০০ টা';
+          eventPills[2].textContent = isEn ? '10 Dec 2031 · 7:00 PM' : '১০ ডিসেম্বর ২০৩১ · সন্ধ্যা ৭:০০ টা';
+          eventPills[3].textContent = isEn ? '12 Dec 2031 · 12:00 PM' : '১২ ডিসেম্বর ২০৩১ · দুপুর ১২:০০ টা';
+          eventDescs[0].textContent = isEn
+            ? 'A traditional pre-wedding feast filled with family warmth, blessings, and joyful stories.'
+            : 'বিয়ের আগে আপনজনদের স্নেহ, আশীর্বাদ ও হাসি-গল্পে সাজানো ঐতিহ্যবাহী প্রীতিভোজের আয়োজন।';
+          eventDescs[1].textContent = isEn
+            ? 'An auspicious evening glowing with turmeric, marigold blossoms, conch shells, and ululation.'
+            : 'কাঁচা হলুদ, গাঁদা ফুলের সুবাস, শঙ্খধ্বনি ও উলুধ্বনিতে রঙিন এক মাঙ্গলিক সন্ধ্যা।';
+          eventDescs[2].textContent = isEn
+            ? 'The sacred hour of Saat Paak, Shubho Drishti, and the eternal union of two souls.'
+            : 'সাতপাকে বাঁধা পড়া, শুভদৃষ্টি ও দুটি হৃদয়ের চিরন্তন মিলনের পবিত্র লগ্ন।';
+          eventDescs[3].textContent = isEn
+            ? 'Welcoming the bride and celebrating together with loved ones at the reception feast.'
+            : 'নববধূ বরণ ও পরিবার-পরিজনদের সঙ্গে আনন্দ ভাগ করে নেওয়ার প্রীতিসম্মেলন।';
+        }
+
+        setText('#story .eyebrow', isEn ? 'Moments & Memories' : 'কিছু মুহূর্ত, কিছু স্মৃতি');
+        setHtml('#story h2', isEn ? 'Our <em>Story</em>' : 'আমাদের <em>গল্প</em>');
+        const pTitles = document.querySelectorAll('.polaroid-title');
+        const pCards = document.querySelectorAll('.polaroid-card');
+        const enTitles = ['First Meet', 'First Trip Together', 'First “I Love You”', 'Our Ashirbad'];
+        const bnTitles = ['প্রথম দেখা', 'প্রথম ঘুরতে যাওয়া', 'প্রথম “ভালোবাসি”', 'শুভ আশীর্বাদ'];
+        const enDescs = [
+          'Our very first meeting and long conversations that sparked something unforgettable.',
+          'Our first trip together beside the sea waves, leaving city noise behind for endless smiles.',
+          'Holding hands and promising to stand beside each other through every season of life.',
+          'Seeking everyone’s heartfelt blessings as we step toward our Ashirbad and forever.'
+        ];
+        pCards.forEach((c, i) => {
+          c.dataset.titleEn = enTitles[i];
+          c.dataset.descriptionEn = enDescs[i];
+          if (pTitles[i]) pTitles[i].textContent = isEn ? enTitles[i] : bnTitles[i];
+        });
+
+        setText('#venue .section-heading .eyebrow', isEn ? 'Awaiting Your Presence' : 'আপনাদের অপেক্ষায়');
+        setHtml('#venue .section-heading h2', isEn ? 'Where We <em>Meet</em>' : 'কোথায় <em>দেখা হবে?</em>');
+        setText('#venue .venue-details a.outline-red', isEn ? 'Get Directions ↗' : 'দিকনির্দেশনা নিন ↗');
+        setText('#travelKicker', isEn ? '🚆 Travel Guide' : '🚆 যাতায়াত নির্দেশিকা');
+        setText('#travelBody', isEn
+          ? 'Just 10 minutes from Digha Railway Station, with direct bus connectivity from Kolkata & Purba Medinipur.'
+          : 'দিঘা রেলওয়ে স্টেশন থেকে মাত্র ১০ মিনিটের পথ। কলকাতা (ধর্মতলা/হাওড়া) ও পূর্ব মেদিনীপুর থেকে সরাসরি বাস পরিষেবা রয়েছে।');
+        setText('#dressKicker', isEn ? '👘 Dress Code' : '👘 পোশাক বিধি');
+        setText('#dressBody', isEn
+          ? 'Haldi: Shades of Yellow/Marigold · Wedding & Reception: Traditional Bengali silk, saree, or panjabi.'
+          : 'গায়ে হলুদ: হলুদ বা বাসন্তী রঙ · শুভ বিবাহ ও বৌভাত: ঐতিহ্যবাহী বাঙালি শাড়ি, পাঞ্জাবি বা উৎসবের পোশাক।');
+        setText('#assistKicker', isEn ? '📍 Share Location' : '📍 লোকেশন শেয়ার করুন');
+        setText('#assistBody', isEn
+          ? 'Easily share the venue map and wedding date with family and friends.'
+          : 'পরিবার ও বন্ধুদের সাথে সহজে বিবাহস্থলের মানচিত্র ও সময়সূচি শেয়ার করুন।');
+        setText('#shareVenueWa', isEn ? 'Send on WhatsApp ↗' : 'WhatsApp-এ পাঠান ↗');
+
+        setText('#rsvpEyebrow', isEn ? 'Your Presence Matters' : 'আপনার মূল্যবান মতামত');
+        setHtml('#rsvpTitle', isEn ? 'RSVP &amp; <em>Blessings</em>' : 'উপস্থিতি ও <em>আশীর্বাদ</em>');
+        setText('#rsvpFormHeading', isEn ? 'Confirm Your Presence' : 'আপনার উপস্থিতি জানান');
+        setText('#rsvpNameLabel', isEn ? 'Your Name' : 'আপনার নাম');
+        rsvpNameInput.placeholder = isEn ? 'e.g., Anirban Sen' : 'যেমন: অনির্বাণ সেন';
+        setText('#rsvpStatusLabel', isEn ? 'Attendance' : 'যোগদানের বিবরণ');
+        setText('#rsvpGuestsLabel', isEn ? 'Guests' : 'অতিথি সংখ্যা');
+        setText('#rsvpNoteLabel', isEn ? 'Your Wishes & Blessings' : 'শুভেচ্ছা ও আশীর্বাদ');
+        rsvpNoteInput.placeholder = isEn ? 'Write your warm blessings for Ankita & Ramesh...' : 'নবদম্পতির জন্য আপনার স্নেহের আশীর্বাদ লিখুন...';
+        setText('#rsvpSubmitBtn', isEn ? 'Post Blessing ❀' : 'আশীর্বাদ জমা দিন ❀');
+        setText('#rsvpWaBtn', isEn ? 'Send via WhatsApp ↗' : 'WhatsApp-এ পাঠান ↗');
+        setText('#blessingsHeading', isEn ? 'Guest Blessings Wall ❀' : 'অতিথিদের আশীর্বাদ ❀');
+
+        setText('#closing .eyebrow', isEn ? 'A Heartfelt Request' : 'একটি আন্তরিক অনুরোধ');
+        setHtml('#closing h2', isEn ? 'Please Do <em>Come!</em>' : 'আসবেন <em>কিন্তু!</em>');
+        setText('#closing .closing-message', isEn
+          ? 'Our special day would remain incomplete without your affectionate presence. Please join us with your entire family.'
+          : 'আমাদের এই বিশেষ দিনে আপনাদের সস্নেহ উপস্থিতি ছাড়া আনন্দের আয়োজন অসম্পূর্ণ থেকে যাবে। তাই পরিবারের সকলকে নিয়ে অবশ্যই আসবেন।');
+        setText('#closing .closing-names span:first-child', isEn ? 'Ankita' : 'অঙ্কিতা');
+        setText('#closing .closing-names span:last-child', isEn ? 'Ramesh' : 'রমেশ');
+        setText('#closing .closing-date', isEn ? '10 December 2031 · 23 Agrahayan 1438' : '১০ ডিসেম্বর ২০৩১ · ২৩ অগ্রহায়ণ ১৪৩৮');
+        setText('#closing .thankyou', isEn
+          ? 'May our new journey be blessed by your love and good wishes.'
+          : 'আপনাদের ভালোবাসা ও আশীর্বাদেই পূর্ণতা পাক আমাদের নতুন পথচলা।');
+        setText('#restartBtn', isEn ? '↶ Replay from Top' : '↶ শুরু থেকে আবার দেখুন');
+        setText('#shareInviteBtn', isEn ? 'Share Invitation ↗' : 'নিমন্ত্রণ শেয়ার করুন ↗');
+        guestLinkInput.placeholder = isEn ? 'Guest name (e.g., Uncle & Aunt)' : 'অতিথির নাম লিখুন (যেমন: কাকু ও কাকিমা)';
+        setText('#copyGuestLinkBtn', isEn ? 'Copy Personalized Link' : 'নামসহ লিঙ্ক কপি করুন');
+        setText('.site-footer span:first-child', isEn ? 'Shubho Porinoy · Ankita & Ramesh' : 'শুভ পরিণয় · অঙ্কিতা ও রমেশ');
+        setText('.site-footer span:last-child', isEn ? 'Rout & Das Families' : 'রাউত ও দাস পরিবার');
+      };
+
+      langToggle.addEventListener('click', () => {
+        applyLanguage(currentLang === 'bn' ? 'en' : 'bn');
+      });
+    });
+  </script>
+</body>
+</html>
